@@ -33,9 +33,9 @@
    "url": "https://github.com/datawhalechina/hello-agents",
    "d": "Datawhale《从零开始构建智能体》：智能体原理与实践",
    "category": "agent",
-   "stars": 88277,
-   "starStr": "88.3k",
-   "pushed": "2026-11"
+   "stars": 89168,
+   "starStr": "89.2k",
+   "pushed": "2026-12"
   },
   {
    "name": "AI Agent Book",
@@ -43,9 +43,9 @@
    "url": "https://github.com/bojieli/ai-agent-book",
    "d": "《深入理解 AI Agent：设计原理与工程实践》开源全书",
    "category": "agent",
-   "stars": 60405,
-   "starStr": "60.4k",
-   "pushed": "2026-11"
+   "stars": 60977,
+   "starStr": "61k",
+   "pushed": "2026-12"
   },
   {
    "name": "12 Factor Agents",
@@ -53,8 +53,8 @@
    "url": "https://github.com/humanlayer/12-factor-agents",
    "d": "Agent 应用的十二条工程原则",
    "category": "agent",
-   "stars": 27493,
-   "starStr": "27.5k",
+   "stars": 27582,
+   "starStr": "27.6k",
    "pushed": "2025-09"
   },
   {
@@ -63,8 +63,8 @@
    "url": "https://github.com/ningg/Agentic-Design-Patterns-CN",
    "d": "《Agentic Design Patterns 智能体设计模式》最佳中文版 PDF（原文 + 中文批注）",
    "category": "agent",
-   "stars": 340,
-   "starStr": "340",
+   "stars": 345,
+   "starStr": "345",
    "pushed": "2026-08"
   },
   {
@@ -73,9 +73,9 @@
    "url": "https://github.com/aliyun/ai-agent-handbook",
    "d": "阿里云出品的 Agent 工程实践手册",
    "category": "agent",
-   "stars": 3822,
-   "starStr": "3.8k",
-   "pushed": "2026-11"
+   "stars": 3988,
+   "starStr": "4k",
+   "pushed": "2026-12"
   },
   {
    "name": "pi-mono",
@@ -83,9 +83,9 @@
    "url": "https://github.com/badlogic/pi-mono",
    "d": "AI agent 工具包：coding agent CLI 与统一 LLM 接口",
    "category": "agent",
-   "stars": 124854,
-   "starStr": "124.9k",
-   "pushed": "2026-11"
+   "stars": 126029,
+   "starStr": "126k",
+   "pushed": "2026-12"
   },
   {
    "name": "Learn Claude Code",
@@ -93,8 +93,8 @@
    "url": "https://github.com/shareAI-lab/learn-claude-code",
    "d": "Bash is all you need：Claude Code 原理拆解",
    "category": "agent",
-   "stars": 81100,
-   "starStr": "81.1k",
+   "stars": 81394,
+   "starStr": "81.4k",
    "pushed": "2026-11"
   },
   {
@@ -103,9 +103,9 @@
    "url": "https://github.com/langchain-ai/langgraph",
    "d": "构建弹性语言 Agent 的编排框架",
    "category": "agent",
-   "stars": 45619,
-   "starStr": "45.6k",
-   "pushed": "2026-11"
+   "stars": 45949,
+   "starStr": "45.9k",
+   "pushed": "2026-12"
   },
   {
    "name": "LangChain 中文教程",
@@ -113,7 +113,7 @@
    "url": "https://github.com/liaokongVFX/LangChain-Chinese-Getting-Started-Guide",
    "d": "LangChain 中文入门指南",
    "category": "agent",
-   "stars": 9145,
+   "stars": 9144,
    "starStr": "9.1k",
    "pushed": "2026-04"
   },
@@ -123,7 +123,7 @@
    "url": "https://github.com/mindverse/Second-Me",
    "d": "训练你的 AI 分身",
    "category": "agent",
-   "stars": 15701,
+   "stars": 15711,
    "starStr": "15.7k",
    "pushed": "2025-09"
   },
@@ -133,8 +133,8 @@
    "url": "https://github.com/xdash/FDE-the-Guidance-Book-of-Forward-Deployed-Engineer",
    "d": "落地部署工程师（FDE）方法论开源书",
    "category": "agent",
-   "stars": 5719,
-   "starStr": "5.7k",
+   "stars": 5792,
+   "starStr": "5.8k",
    "pushed": "2026-11"
   },
   {
@@ -143,7 +143,7 @@
    "url": "https://github.com/Nicolepcx/ai-agents-the-definitive-guide",
    "d": "《AI Agents: The Definitive Guide》配套仓库",
    "category": "agent",
-   "stars": 3053,
+   "stars": 3085,
    "starStr": "3.1k",
    "pushed": "2026-08"
   },
@@ -153,9 +153,9 @@
    "url": "https://github.com/cobusgreyling/loop-engineering",
    "d": "Agent 循环工程实用模式与起点模板",
    "category": "agent",
-   "stars": 11854,
+   "stars": 11885,
    "starStr": "11.9k",
-   "pushed": "2026-11"
+   "pushed": "2026-12"
   },
   {
    "name": "LLaMA-Factory",
@@ -163,9 +163,9 @@
    "url": "https://github.com/hiyouga/LLaMA-Factory",
    "d": "大模型微调一站式工具链",
    "category": "llm",
-   "stars": 76328,
-   "starStr": "76.3k",
-   "pushed": "2026-11"
+   "stars": 76431,
+   "starStr": "76.4k",
+   "pushed": "2026-12"
   },
   {
    "name": "minimind",
@@ -173,8 +173,8 @@
    "url": "https://github.com/jingyaogong/minimind",
    "d": "2 小时从零训练 64M 参数的小 GPT",
    "category": "llm",
-   "stars": 73459,
-   "starStr": "73.5k",
+   "stars": 75891,
+   "starStr": "75.9k",
    "pushed": "2026-11"
   },
   {
@@ -183,7 +183,7 @@
    "url": "https://github.com/datawhalechina/self-llm",
    "d": "面向 Linux 环境的开源大模型快速部署教程",
    "category": "llm",
-   "stars": 32891,
+   "stars": 32946,
    "starStr": "32.9k",
    "pushed": "2026-11"
   },
@@ -193,9 +193,9 @@
    "url": "https://github.com/datawhalechina/prompt-engineering-for-developers",
    "d": "吴恩达大模型系列课程中文版",
    "category": "llm",
-   "stars": 24958,
+   "stars": 24983,
    "starStr": "25k",
-   "pushed": "2025-06"
+   "pushed": "2026-12"
   },
   {
    "name": "大模型基础",
@@ -203,8 +203,8 @@
    "url": "https://github.com/ZJU-LLMs/Foundations-of-LLMs",
    "d": "浙大《大模型基础》教材配套仓库",
    "category": "llm",
-   "stars": 18659,
-   "starStr": "18.7k",
+   "stars": 18756,
+   "starStr": "18.8k",
    "pushed": "2025-12"
   },
   {
@@ -213,8 +213,8 @@
    "url": "https://github.com/Lordog/dive-into-llms",
    "d": "《动手学大模型》系列编程实践教程",
    "category": "llm",
-   "stars": 61640,
-   "starStr": "61.6k",
+   "stars": 62120,
+   "starStr": "62.1k",
    "pushed": "2025-10"
   },
   {
@@ -223,8 +223,8 @@
    "url": "https://github.com/scutan90/DeepLearning-500-questions",
    "d": "以问答形式覆盖深度学习知识点",
    "category": "llm",
-   "stars": 57734,
-   "starStr": "57.7k",
+   "stars": 57751,
+   "starStr": "57.8k",
    "pushed": "2024-06"
   },
   {
@@ -233,7 +233,7 @@
    "url": "https://github.com/luhengshiwo/LLMForEverybody",
    "d": "人人都能看懂的大模型知识，面试向",
    "category": "llm",
-   "stars": 7593,
+   "stars": 7612,
    "starStr": "7.6k",
    "pushed": "2026-08"
   },
@@ -243,8 +243,8 @@
    "url": "https://github.com/WangRongsheng/awesome-LLM-resourses",
    "d": "全世界最好的 LLM 资料总结",
    "category": "llm",
-   "stars": 9115,
-   "starStr": "9.1k",
+   "stars": 9160,
+   "starStr": "9.2k",
    "pushed": "2026-11"
   },
   {
@@ -253,7 +253,7 @@
    "url": "https://github.com/jeinlee1991/chinese-llm-benchmark",
    "d": "203 个大模型的中文实测对比",
    "category": "llm",
-   "stars": 6537,
+   "stars": 6540,
    "starStr": "6.5k",
    "pushed": "2026-11"
   },
@@ -263,8 +263,8 @@
    "url": "https://github.com/ScienceOne-AI/DeepSeek-671B-SFT-Guide",
    "d": "DeepSeek 671B 全参微调开源方案",
    "category": "llm",
-   "stars": 813,
-   "starStr": "813",
+   "stars": 815,
+   "starStr": "815",
    "pushed": "2025-03"
   },
   {
@@ -273,7 +273,7 @@
    "url": "https://github.com/Hoper-J/AI-Guide-and-Demos-zh_CN",
    "d": "AI/LLM 入门逐步指南与示例代码",
    "category": "llm",
-   "stars": 4854,
+   "stars": 4867,
    "starStr": "4.9k",
    "pushed": "2026-10"
   },
@@ -283,7 +283,7 @@
    "url": "https://github.com/langgptai/LangGPT",
    "d": "结构化提示词编写方法论",
    "category": "llm",
-   "stars": 12755,
+   "stars": 12778,
    "starStr": "12.8k",
    "pushed": "2026-09"
   },
@@ -293,7 +293,7 @@
    "url": "https://github.com/floodsung/Deep-Learning-Papers-Reading-Roadmap",
    "d": "深度学习论文阅读路线图",
    "category": "llm",
-   "stars": 39605,
+   "stars": 39603,
    "starStr": "39.6k",
    "pushed": "2022-11"
   },
@@ -303,7 +303,7 @@
    "url": "https://github.com/walkinglabs/hands-on-modern-rl",
    "d": "开源动手学强化学习教程",
    "category": "llm",
-   "stars": 4994,
+   "stars": 5032,
    "starStr": "5k",
    "pushed": "2026-11"
   },
@@ -313,8 +313,8 @@
    "url": "https://github.com/phodal/aigc",
    "d": "《构筑大语言模型应用》开源电子书",
    "category": "llm",
-   "stars": 1647,
-   "starStr": "1.6k",
+   "stars": 1650,
+   "starStr": "1.7k",
    "pushed": "2024-01"
   },
   {
@@ -323,8 +323,8 @@
    "url": "https://github.com/CyC2018/CS-Notes",
    "d": "面试必备基础知识：算法、操作系统、网络",
    "category": "code",
-   "stars": 186622,
-   "starStr": "186.6k",
+   "stars": 186670,
+   "starStr": "186.7k",
    "pushed": "2026-11"
   },
   {
@@ -333,8 +333,8 @@
    "url": "https://github.com/donnemartin/system-design-primer",
    "d": "系统设计入门经典",
    "category": "code",
-   "stars": 379814,
-   "starStr": "379.8k",
+   "stars": 379578,
+   "starStr": "379.6k",
    "pushed": "2026-09"
   },
   {
@@ -343,8 +343,8 @@
    "url": "https://github.com/ByteByteGoHq/system-design-101",
    "d": "图解系统设计",
    "category": "code",
-   "stars": 91470,
-   "starStr": "91.5k",
+   "stars": 91596,
+   "starStr": "91.6k",
    "pushed": "2025-04"
   },
   {
@@ -353,9 +353,9 @@
    "url": "https://github.com/kamranahmedse/developer-roadmap",
    "d": "交互式开发者成长路线图",
    "category": "code",
-   "stars": 373065,
-   "starStr": "373.1k",
-   "pushed": "2026-11"
+   "stars": 373432,
+   "starStr": "373.4k",
+   "pushed": "2026-12"
   },
   {
    "name": "Java 设计模式",
@@ -363,7 +363,7 @@
    "url": "https://github.com/iluwatar/java-design-patterns",
    "d": "Java 设计模式最佳实践合集",
    "category": "code",
-   "stars": 94909,
+   "stars": 94921,
    "starStr": "94.9k",
    "pushed": "2026-10"
   },
@@ -373,7 +373,7 @@
    "url": "https://github.com/kamranahmedse/design-patterns-for-humans",
    "d": "超通俗的设计模式讲解",
    "category": "code",
-   "stars": 48983,
+   "stars": 48992,
    "starStr": "49k",
    "pushed": "2024-12"
   },
@@ -383,7 +383,7 @@
    "url": "https://github.com/DovAmir/awesome-design-patterns",
    "d": "软件与架构设计模式清单",
    "category": "code",
-   "stars": 49953,
+   "stars": 50029,
    "starStr": "50k",
    "pushed": "2024-10"
   },
@@ -393,8 +393,8 @@
    "url": "https://github.com/codecrafters-io/build-your-own-x",
    "d": "从零实现 Redis/Git/引擎来学编程",
    "category": "code",
-   "stars": 566509,
-   "starStr": "566.5k",
+   "stars": 567864,
+   "starStr": "567.9k",
    "pushed": "2026-11"
   },
   {
@@ -403,9 +403,9 @@
    "url": "https://github.com/practical-tutorials/project-based-learning",
    "d": "项目式学习教程清单",
    "category": "code",
-   "stars": 290732,
-   "starStr": "290.7k",
-   "pushed": "2026-11"
+   "stars": 291140,
+   "starStr": "291.1k",
+   "pushed": "2026-12"
   },
   {
    "name": "freeCodeCamp",
@@ -413,9 +413,9 @@
    "url": "https://github.com/freeCodeCamp/freeCodeCamp",
    "d": "免费开源的编程学习平台",
    "category": "code",
-   "stars": 459760,
-   "starStr": "459.8k",
-   "pushed": "2026-11"
+   "stars": 460014,
+   "starStr": "460k",
+   "pushed": "2026-12"
   },
   {
    "name": "labuladong 算法",
@@ -423,7 +423,7 @@
    "url": "https://github.com/labuladong/fucking-algorithm",
    "d": "算法刷题套路手册",
    "category": "code",
-   "stars": 136112,
+   "stars": 136127,
    "starStr": "136.1k",
    "pushed": "2026-10"
   },
@@ -433,7 +433,7 @@
    "url": "https://github.com/MisterBooo/LeetCodeAnimation",
    "d": "LeetCode 动画题解",
    "category": "code",
-   "stars": 76716,
+   "stars": 76704,
    "starStr": "76.7k",
    "pushed": "2026-06"
   },
@@ -443,9 +443,9 @@
    "url": "https://github.com/doocs/leetcode",
    "d": "LeetCode 多语言题解与算法图解（原始版本，持续更新）",
    "category": "code",
-   "stars": 36779,
+   "stars": 36806,
    "starStr": "36.8k",
-   "pushed": "2026-11"
+   "pushed": "2026-12"
   },
   {
    "name": "专业程序员之路",
@@ -453,7 +453,7 @@
    "url": "https://github.com/stanzhai/be-a-professional-programmer",
    "d": "成为专业程序员所需资料合集",
    "category": "code",
-   "stars": 9927,
+   "stars": 9926,
    "starStr": "9.9k",
    "pushed": "2023-02"
   },
@@ -463,7 +463,7 @@
    "url": "https://github.com/phodal/microfrontends",
    "d": "Micro-frontend Architecture in Action",
    "category": "code",
-   "stars": 3105,
+   "stars": 3106,
    "starStr": "3.1k",
    "pushed": "2021-10"
   },
@@ -473,8 +473,8 @@
    "url": "https://github.com/sindresorhus/awesome",
    "d": "Awesome 清单的总目录",
    "category": "lists",
-   "stars": 545261,
-   "starStr": "545.3k",
+   "stars": 548878,
+   "starStr": "548.9k",
    "pushed": "2026-09"
   },
   {
@@ -483,9 +483,9 @@
    "url": "https://github.com/public-apis/public-apis",
    "d": "免费 API 大全",
    "category": "lists",
-   "stars": 502199,
-   "starStr": "502.2k",
-   "pushed": "2026-11"
+   "stars": 503430,
+   "starStr": "503.4k",
+   "pushed": "2026-12"
   },
   {
    "name": "Free for Dev",
@@ -493,9 +493,9 @@
    "url": "https://github.com/ripienaar/free-for-dev",
    "d": "开发者免费额度大全",
    "category": "lists",
-   "stars": 144500,
-   "starStr": "144.5k",
-   "pushed": "2026-11"
+   "stars": 145004,
+   "starStr": "145k",
+   "pushed": "2026-12"
   },
   {
    "name": "Awesome Selfhosted",
@@ -503,9 +503,9 @@
    "url": "https://github.com/Awesome-Selfhosted/Awesome-Selfhosted",
    "d": "可自托管的网络服务与软件清单",
    "category": "lists",
-   "stars": 341898,
-   "starStr": "341.9k",
-   "pushed": "2026-11"
+   "stars": 343998,
+   "starStr": "344k",
+   "pushed": "2026-12"
   },
   {
    "name": "Awesome Cheatsheets",
@@ -513,7 +513,7 @@
    "url": "https://github.com/LeCoupa/awesome-cheatsheets",
    "d": "编程语言与工具速查表合集",
    "category": "lists",
-   "stars": 46725,
+   "stars": 46748,
    "starStr": "46.7k",
    "pushed": "2026-10"
   },
@@ -523,7 +523,7 @@
    "url": "https://github.com/PatrickJS/awesome-cursorrules",
    "d": "Cursor 规则文件合集",
    "category": "lists",
-   "stars": 41202,
+   "stars": 41214,
    "starStr": "41.2k",
    "pushed": "2026-05"
   },
@@ -533,7 +533,7 @@
    "url": "https://github.com/filipecalegario/awesome-vibe-coding",
    "d": "Vibe Coding 资料清单",
    "category": "lists",
-   "stars": 5464,
+   "stars": 5476,
    "starStr": "5.5k",
    "pushed": "2026-04"
   },
@@ -543,7 +543,7 @@
    "url": "https://github.com/taowen/awesome-lowcode",
    "d": "国内低代码平台清单",
    "category": "lists",
-   "stars": 14747,
+   "stars": 14748,
    "starStr": "14.7k",
    "pushed": "2024-11"
   },
@@ -553,8 +553,8 @@
    "url": "https://github.com/TapXWorld/ChinaTextbook",
    "d": "全国小初高与大学 PDF 教材",
    "category": "lists",
-   "stars": 85342,
-   "starStr": "85.3k",
+   "stars": 85630,
+   "starStr": "85.6k",
    "pushed": "2026-10"
   },
   {
@@ -573,7 +573,7 @@
    "url": "https://github.com/nwuzmedoutlook/university",
    "d": "120+ 国内高校课程资源整理",
    "category": "lists",
-   "stars": 1237,
+   "stars": 1238,
    "starStr": "1.2k",
    "pushed": "2026-09"
   },
@@ -583,8 +583,8 @@
    "url": "https://github.com/chinese-poetry/chinese-poetry",
    "d": "最全的中文诗歌语料库",
    "category": "lists",
-   "stars": 54621,
-   "starStr": "54.6k",
+   "stars": 54703,
+   "starStr": "54.7k",
    "pushed": "2026-06"
   },
   {
@@ -593,9 +593,9 @@
    "url": "https://github.com/ikaijua/Awesome-AITools",
    "d": "AI 工具清单",
    "category": "lists",
-   "stars": 6392,
+   "stars": 6416,
    "starStr": "6.4k",
-   "pushed": "2026-11"
+   "pushed": "2026-12"
   },
   {
    "name": "HelloGitHub",
@@ -613,8 +613,8 @@
    "url": "https://github.com/SnailDev/github-hot-hub",
    "d": "GitHub 热门仓库小时榜",
    "category": "discover",
-   "stars": 111,
-   "starStr": "111",
+   "stars": 112,
+   "starStr": "112",
    "pushed": "2026-11"
   },
   {
@@ -623,9 +623,9 @@
    "url": "https://github.com/imsyy/DailyHotApi",
    "d": "今日热榜聚合 API，支持 RSS",
    "category": "discover",
-   "stars": 4113,
+   "stars": 4122,
    "starStr": "4.1k",
-   "pushed": "2026-03"
+   "pushed": "2026-12"
   },
   {
    "name": "BestBlogs",
@@ -633,7 +633,7 @@
    "url": "https://github.com/ginobefun/BestBlogs",
    "d": "优质编程与 AI 文章精选（bestblogs.dev）",
    "category": "discover",
-   "stars": 4099,
+   "stars": 4106,
    "starStr": "4.1k",
    "pushed": "2026-07"
   },
@@ -643,9 +643,9 @@
    "url": "https://github.com/charliedream1/ai_quant_trade",
    "d": "股票 AI 操盘手：学习、模拟到实盘一站式",
    "category": "discover",
-   "stars": 6803,
+   "stars": 6817,
    "starStr": "6.8k",
-   "pushed": "2026-11"
+   "pushed": "2026-12"
   }
  ]
 }
