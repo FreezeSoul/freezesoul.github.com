@@ -8,7 +8,7 @@
   {
    "slug": "res",
    "name": "资源下载",
-   "count": 46
+   "count": 45
   },
   {
    "slug": "online",
@@ -169,12 +169,6 @@
    "name": "FitGirl Repacks",
    "url": "https://fitgirl-repacks.site/popular-repacks/",
    "favicon": "https://fitgirl-repacks.site/favicon.ico",
-   "category": "res"
-  },
-  {
-   "name": "DODI Repacks",
-   "url": "https://dodi-repacks.site/",
-   "favicon": "https://dodi-repacks.site/favicon.ico",
    "category": "res"
   },
   {
