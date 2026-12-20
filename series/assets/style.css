@@ -600,8 +600,50 @@ button {
 
 /* ── 系列首页与总入口的分期卡片 ───────────────────── */
 
+/* 首页没有右侧本页目录，三栏网格会在右边空出一条 220px 的空栏，这里收成两栏 */
+.sr-shell-home {
+  grid-template-columns: var(--sr-nav-w) minmax(0, 1fr);
+}
+
 .sr-home-head {
-  margin-bottom: 40px;
+  margin-bottom: 28px;
+}
+
+/* 系列封面图：同时也是分享卡片的图，放在标题正下方 */
+.sr-home-poster {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 36px;
+  border: 1px solid var(--sr-line-strong);
+  border-radius: 14px;
+  background: var(--sr-surface);
+}
+
+/* 首页的系列简介：说清这个系列在讲什么 */
+.sr-home-lead {
+  max-width: 760px;
+  margin: 0 0 24px;
+  color: var(--sr-text-2);
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+.sr-home-lead p {
+  margin: 0 0 1em;
+}
+
+/* 进度与体例说明，放在简介下面 */
+.sr-home-note {
+  max-width: 760px;
+  margin: 0 0 36px;
+  padding: 14px 18px;
+  border: 1px solid var(--sr-line);
+  border-radius: var(--sr-radius);
+  background: var(--sr-surface);
+  color: var(--sr-text-3);
+  font-size: 14px;
+  line-height: 1.75;
 }
 
 .sr-cards {
@@ -612,7 +654,7 @@ button {
 
 .sr-card {
   display: grid;
-  gap: 10px;
+  gap: 12px;
   height: 100%;
   padding: 16px;
   border: 1px solid var(--sr-line-strong);
@@ -640,10 +682,47 @@ button {
   width: 100%;
   height: 100%;
   object-fit: contain;
+  transition: transform 0.25s ease-out;
 }
 
+/* 悬停时封面轻微放大，图像整体放大，不会切掉画面内容 */
+.sr-card:hover .sr-card-cover img {
+  transform: scale(1.02);
+}
+
+/* 题签行：期号章 + 主题标签 + 交付日期，排在封面上方，不与封面画面重叠 */
+.sr-card-rail {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* 期号：方章，等宽字体 */
 .sr-card-num {
-  color: var(--sr-accent);
+  padding: 2px 7px;
+  border: 1px solid var(--sr-accent-soft);
+  border-radius: 6px;
+  background: var(--sr-accent-soft);
+  color: var(--sr-accent-text);
+  font-family: var(--sr-mono);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* 主题：胶囊标签，点出这一期在系列里负责哪一层 */
+.sr-card-topic {
+  padding: 2px 9px;
+  border: 1px solid var(--sr-line-strong);
+  border-radius: 999px;
+  color: var(--sr-text-2);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* 交付日期：靠右，与期号一起构成期数信息 */
+.sr-card-date {
+  margin-left: auto;
+  color: var(--sr-text-3);
   font-family: var(--sr-mono);
   font-size: 12px;
 }
@@ -652,6 +731,13 @@ button {
   font-size: 17px;
   font-weight: 600;
   line-height: 1.5;
+}
+
+/* 卡片上的一行导语：补一句「这期在讲什么」，让首页能当成整条主线来读 */
+.sr-card-lead {
+  color: var(--sr-text-2);
+  font-size: 14px;
+  line-height: 1.7;
 }
 
 .sr-card-meta {
