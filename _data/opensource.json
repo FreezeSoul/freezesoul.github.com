@@ -3,7 +3,7 @@
   {
    "slug": "agent",
    "name": "Agent 与 LLM 工程",
-   "count": 13
+   "count": 12
   },
   {
    "slug": "llm",
@@ -116,16 +116,6 @@
    "stars": 9143,
    "starStr": "9.1k",
    "pushed": "2026-04"
-  },
-  {
-   "name": "Second-Me",
-   "repo": "mindverse/Second-Me",
-   "url": "https://github.com/mindverse/Second-Me",
-   "d": "训练你的 AI 分身",
-   "category": "agent",
-   "stars": 15720,
-   "starStr": "15.7k",
-   "pushed": "2025-09"
   },
   {
    "name": "FDE 指南手册",
