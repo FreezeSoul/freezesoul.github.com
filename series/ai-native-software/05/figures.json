@@ -1,0 +1,32 @@
+{
+  "figures": [
+    {
+      "id": "layers",
+      "image": "frames/fig-layers.png",
+      "unit": "N041",
+      "alt": "自上而下五层：规划、界面定义、界面运行、交互资产、业务能力；右侧标出智能负责规划，界面运行时负责解释定义、渲染组件、分发用户操作",
+      "caption": "界面架构的五层"
+    },
+    {
+      "id": "checklists",
+      "image": "frames/fig-checklists.png",
+      "unit": "N071",
+      "alt": "两只清单并排：左「测试集」四条，右「运行版本清单」三条",
+      "caption": "测试集与运行版本清单"
+    },
+    {
+      "id": "objects",
+      "image": "frames/fig-objects.png",
+      "unit": "N084",
+      "alt": "四张等宽卡片一排：任务、角色、执行分配、执行会话；左下一个执行者承担三个角色",
+      "caption": "工作独立需要的四个对象"
+    },
+    {
+      "id": "matrix",
+      "image": "frames/fig-matrix.png",
+      "unit": "N141",
+      "alt": "三种主体 × 五项行动的对照矩阵；下半页的规则架分两段累积：界面与工具集合 → 有效授权的交集 → 用户亲自提交、执行主体由谁绑定",
+      "caption": "权限：主体、行动与授权"
+    }
+  ]
+}

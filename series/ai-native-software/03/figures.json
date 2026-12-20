@@ -1,0 +1,32 @@
+{
+  "figures": [
+    {
+      "id": "parts",
+      "image": "frames/fig-parts.png",
+      "unit": "N025",
+      "alt": "一列编号要点随口播点亮，右侧三枚落点标签与条目同行相对：知识进本体与上下文，方法进 Skill 或固化为流程，规则在执行层独立实施",
+      "caption": "三类内容，各有各的落点"
+    },
+    {
+      "id": "invariant",
+      "image": "frames/fig-invariant.png",
+      "unit": "N039",
+      "alt": "三条业务路径都穿过一条琥珀色的业务不变量带，下排是三个例子，以及从关键业务对象入手的四步梳理",
+      "caption": "业务不变量：无论业务走哪条路径，都必须成立的条件"
+    },
+    {
+      "id": "judgements",
+      "image": "frames/fig-judgements.png",
+      "unit": "N108",
+      "alt": "同一笔采购要过三种不同的判断：行为、事实、方案；验收标准分三类：必达结果、禁止的副作用、质量指标",
+      "caption": "行为、事实、方案是三种不同的判断"
+    },
+    {
+      "id": "trace",
+      "image": "frames/fig-trace.png",
+      "unit": "N134",
+      "alt": "一条以任务为单位的执行轨迹：任务标识与行动标识把模型调用、检索、工具、控制判定与业务结果串在一条链上",
+      "caption": "执行轨迹：把一次执行串成可追查的链"
+    }
+  ]
+}

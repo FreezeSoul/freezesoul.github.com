@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<!-- cmw:episode {"series":"ai-native-software","id":"2026-007","number":6,"title":"AI 原生软件，如何实现能力的持续演进？","source":"series/ai-native-software/materials/2026-007/episode-06-self-evolving-software-script-v5.5.md","sha256":"030016273a9214e9f85841738dd63bcd935aba96ad80d1b31b54b7814e894653","merged":[],"figures":"9b7c088c2715","master":"v01","assetVersion":"9fed86474fc8"} -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 06 期 · AI 原生软件，如何实现能力的持续演进？ · AI 原生软件：架构与演进</title>
+<meta name="description" content="AI 原生软件，如何实现能力的持续演进？：前几期，我们讨论了智能怎样理解业务、组织执行，以及软件如何提供和控制这些能力。">
+<link rel="stylesheet" href="../../assets/style.css?v=9fed86474fc8">
+<script>(function(){try{var s=localStorage.getItem('theme');if(s==='light'||(!s&&matchMedia('(prefers-color-scheme: light)').matches))document.documentElement.setAttribute('data-theme','light');}catch(e){}})();</script>
+</head>
+<body data-series="ai-native-software">
+<a class="sr-skip" href="#sr-main">跳到正文</a>
+<header class="sr-topbar">
+<div class="sr-topbar-inner">
+<button class="sr-menu" id="sr-menu" type="button" aria-controls="sr-nav" aria-expanded="false">目录</button>
+<a class="sr-brand" href="../../index.html">系列</a>
+<p class="sr-crumb"><span class="sr-crumb-series">AI 原生软件：架构与演进</span><span class="sr-crumb-sep" aria-hidden="true">/</span><span>第 06 期</span></p>
+<div class="sr-top-actions">
+<button class="sr-theme" id="sr-theme" type="button" aria-label="切换深浅主题" title="切换深浅主题">◐</button>
+<a class="sr-back" href="../../../">返回博客</a>
+</div>
+</div>
+</header>
+<div class="sr-shell">
+<nav class="sr-nav" id="sr-nav" aria-label="系列目录">
+<p class="sr-nav-series"><a href="../">AI 原生软件：架构与演进</a></p>
+<ol class="sr-nav-list">
+<li class="sr-nav-item">
+<a class="sr-nav-link" href="../01/"><span class="sr-nav-num">01</span><span class="sr-nav-title">AI 原生软件，到底应该怎么设计？</span></a>
+</li>
+<li class="sr-nav-item">
+<a class="sr-nav-link" href="../02/"><span class="sr-nav-num">02</span><span class="sr-nav-title">为什么 AI 需要理解业务本体？</span></a>
+</li>
+<li class="sr-nav-item">
+<a class="sr-nav-link" href="../03/"><span class="sr-nav-num">03</span><span class="sr-nav-title">当 AI 获得自主性，智能系统该如何保持可控？</span></a>
+</li>
+<li class="sr-nav-item">
+<a class="sr-nav-link" href="../04/"><span class="sr-nav-num">04</span><span class="sr-nav-title">从固定工作流到智能动态编排</span></a>
+</li>
+<li class="sr-nav-item">
+<a class="sr-nav-link" href="../05/"><span class="sr-nav-num">05</span><span class="sr-nav-title">Agent 时代，软件究竟应该以什么形态存在？</span></a>
+</li>
+<li class="sr-nav-item is-current">
+<a class="sr-nav-link" href="./" aria-current="page"><span class="sr-nav-num">06</span><span class="sr-nav-title">AI 原生软件，如何实现能力的持续演进？</span></a>
+<ol class="sr-nav-sub">
+<li><a href="./#ch-01">01｜从解决问题，到建设解决问题的能力</a></li>
+<li><a href="./#ch-02">02｜初始能力建设：企业级知识蒸馏</a></li>
+<li><a href="./#ch-03">03｜运行反馈建设：发现真正的能力缺口</a></li>
+<li><a href="./#ch-04">04｜能力生产建设：改善已有能力，获得新的能力</a></li>
+<li><a href="./#ch-05">05｜资产生命周期建设：控制演进过程中的系统复杂度</a></li>
+<li><a href="./#ch-06">06｜持续演进建设：让能力生产成为系统运行机制</a></li>
+</ol>
+</li>
+<li class="sr-nav-item">
+<a class="sr-nav-link" href="../07/"><span class="sr-nav-num">07</span><span class="sr-nav-title">从 Agent 到 Intelligence Service——企业软件的智能层设计</span></a>
+</li>
+</ol>
+</nav>
+<main class="sr-main" id="sr-main">
+<article class="sr-article">
+<header class="sr-head">
+<p class="sr-kicker">第 06 期 · 口播稿 V5.5 · 6 章 · 约 9 分钟</p>
+<h1>AI 原生软件，如何实现能力的持续演进？</h1>
+
+</header>
+<div class="sr-prose">
+<h2 id="ch-01">01｜从解决问题，到建设解决问题的能力</h2>
+<p>前几期，我们讨论了智能怎样理解业务、组织执行，以及软件如何提供和控制这些能力。</p>
+<p>今天，我们进一步讨论，软件在持续运行的过程中，怎样不断获得新的能力。</p>
+<p>首先需要区分两个视角：Agent 自身的演进，与软件系统的演进。</p>
+<p>优化工具选择、上下文管理和问题求解方法，提升的是智能执行者的能力。</p>
+<p>而补充业务知识、完善业务规则、增加计算接口，即使模型和 Agent Runtime 完全不变，也能够扩展软件的业务处理能力。</p>
+<p>所以，Agent 变强，不等于软件变强；软件变强，也不一定需要 Agent 本身发生变化。</p>
+<p>一次任务中的反思、重试和重新规划，解决的是当前问题。只有当新的知识、方法或者执行能力能够被后续任务复用时，才形成了持续性的能力积累。</p>
+<p>我理解的软件自演进，本质上是将解决问题的过程，逐渐转化为建设解决问题能力的过程。</p>
+<figure class="sr-fig" id="fig-definition">
+<a class="sr-fig-open" href="frames/fig-definition.png" target="_blank" rel="noopener" title="点开看原图"><img src="frames/fig-definition.png" alt="上半是定义金句「本质上是将解决问题的过程，逐渐转化为建设解决问题能力的过程」，核心词着青色；下方五联条：初始能力建设、运行反馈、能力生产、资产生命周期、持续演进" loading="lazy"></a>
+<figcaption>软件自演进的定义，与五项工程建设</figcaption>
+</figure>
+<p>这意味着，除了正常的业务运行机制，软件还需要建立一套能力生产机制。</p>
+<p>这套机制涉及五项工程建设：初始能力建设、运行反馈、能力生产、资产生命周期管理，以及持续演进机制。</p>
+<h2 id="ch-02">02｜初始能力建设：企业级知识蒸馏</h2>
+<p>软件的初始能力，主要来源于企业已有的知识、代码、业务流程和工作经验。</p>
+<p>过去两年，很多企业开始建设知识库、RAG 和业务语义体系。但相比知识如何组织，我们同样需要关注知识如何被软件消费。</p>
+<p>知识的消费方式，决定了它应该以什么形态存在。</p>
+<p>例如，同一份采购制度，员工问答需要的是可检索的知识条目，采购审批需要的是能够执行的业务规则，而验证采购行为是否合规，则需要对应的测试用例。</p>
+<p>我把从企业已有资产中提取知识，并根据消费方式将其转换为可复用软件资产的过程，称为企业级知识蒸馏。</p>
+<p>它不是模型训练意义上的知识蒸馏，而是一种应用侧的知识工程。</p>
+<p>从实际消费方式来看，可以分成七个方向。</p>
+<p>第一，语义蒸馏。提取业务对象、关系、术语和指标口径，形成本体、语义字典及数据映射，用于业务理解和实体解析。</p>
+<p>第二，事实蒸馏。提取业务事实、专业资料和政策条款，形成可检索的领域知识，用于上下文装配与事实核验。</p>
+<p>第三，方法蒸馏。提取工作方法、操作策略和适用条件，形成 Skill 或操作手册，供 Agent 按需使用。</p>
+<p>第四，过程蒸馏。提取活动序列、数据依赖、状态变化和验收要求，形成 SOP 或 Workflow。</p>
+<p>第五，决策蒸馏。提取决策条件、权衡指标和策略参数，形成决策表、策略函数或者可复用案例。</p>
+<p>第六，能力蒸馏。识别已有的计算方法、接口和软件组件，将其封装为具有明确契约的 Tool 或 API。</p>
+<p>第七，约束与评价蒸馏。提取业务限制、成功定义和失败边界，形成 Rule、Policy、Test 和 Eval。</p>
+<p>这七个方向提供的是一种资产选择方法，而不是七套独立的知识系统。</p>
+<figure class="sr-fig" id="fig-carriers">
+<a class="sr-fig-open" href="frames/fig-carriers.png" target="_blank" rel="noopener" title="点开看原图"><img src="frames/fig-carriers.png" alt="七格带收拢成一行「资产选择方法」，下方架子上五个载体落位：折角文档「LLM Wiki」、窗形面板「本体」、胶囊「Agent Memory」、齿轮卡「Skill」、流程框「Workflow」，各带一行职责签" loading="lazy"></a>
+<figcaption>七种资产形态，五种载体</figcaption>
+</figure>
+<p>本体、LLM Wiki、Agent Memory、Skill 和 Workflow，可以分别承担不同的知识组织与消费职责。</p>
+<p>在资产建设过程中，需要重点关注三个工程问题。</p>
+<p>第一，资产契约，Asset Contract。明确资产的业务语义、适用范围、来源依据、消费方式和验证要求。</p>
+<p>第二，资产协调，Registry Reconciliation。建设新资产之前，检查已有能力，决定新增、修订、合并还是替换。</p>
+<p>第三，来源与依赖管理。</p>
+<p>例如，一项采购制度发生变化，受到影响的可能包括知识条目、审批规则、分析 Skill 和测试用例。</p>
+<p>通过建立原始知识与衍生资产之间的依赖关系，可以识别知识变更的影响范围，并触发相应的资产更新与复验。</p>
+<p>库存余额、订单状态等实时业务数据不应固化为知识资产，而应在任务执行时通过权威业务服务查询。</p>
+<p>在具体实施时，建议采用任务驱动的蒸馏方式。</p>
+<p>从目标业务任务出发，盘点已有知识和软件能力，识别缺失的资产，利用文档解析、代码分析和接口描述完成知识提取，并通过实际任务验证资产的消费效果。</p>
+<p>这样，初始能力建设就不再是一次大规模的知识整理活动，而是面向业务目标的软件能力建设过程。</p>
+<h2 id="ch-03">03｜运行反馈建设：发现真正的能力缺口</h2>
+<p>Agent 可以通过临时推理、重新规划和工具组合，弥补软件已有能力的不足。</p>
+<p>但这种灵活性，也可能掩盖软件本身存在的能力缺口。</p>
+<p>例如，一项经营分析任务虽然成功完成，但过程中发生了大量重复查询、指标口径纠正和人工介入。</p>
+<p>任务成功，并不代表系统已经具备成熟的业务处理能力。</p>
+<p>因此，运行反馈不仅需要关注任务结果，还需要关注执行过程与完成任务所付出的成本。</p>
+<p>建议重点记录四类信息。</p>
+<p>第一，任务信息，包括目标、输入条件和交付物。</p>
+<p>第二，执行轨迹，包括模型调用、知识检索、上下文装配和工具调用。</p>
+<p>第三，资产及版本，包括实际使用的知识、本体、规则、Skill、流程和工具。</p>
+<p>第四，业务结果，包括业务验收、人工纠正、返工和异常处理。</p>
+<p>这些信息共同构成能力缺口诊断的证据基础。</p>
+<p>这里可以引入一个工程对象，叫作能力缺口，Capability Gap。</p>
+<figure class="sr-fig" id="fig-gap">
+<a class="sr-fig-open" href="frames/fig-gap.png" target="_blank" rel="noopener" title="点开看原图"><img src="frames/fig-gap.png" alt="两根横尺上下并排：上尺「业务目标所要求的能力」，下尺「系统当前实际具备的能力」；右端差出的一段标着红色的 Capability Gap，下方列出四个来源：知识缺失、工作方法不成熟、执行效率不足、软件功能缺陷" loading="lazy"></a>
+<figcaption>能力缺口：要求与实际之差</figcaption>
+</figure>
+<p>它描述的是业务目标所要求的能力，与系统当前实际具备的能力之间的差距。</p>
+<p>这种差距可能来自知识缺失、工作方法不成熟、执行效率不足，也可能来自软件功能缺陷。</p>
+<p>归因之前，先依据权威业务状态和验收标准核实实际结果，排除评价器误判。再通过运行轨迹、任务复现和对照实验定位问题，实验中尽量保持其他条件不变，逐项验证可疑因素。</p>
+<p>对于尚未明确归因的问题，继续积累证据，而不是直接修改 Prompt、Skill 或业务程序。</p>
+<p>最终，形成具有运行证据、影响范围、建设目标和验收条件的能力建设需求。</p>
+<p>这就建立了业务运行与能力生产之间的反馈接口。</p>
+<h2 id="ch-04">04｜能力生产建设：改善已有能力，获得新的能力</h2>
+<p>识别能力缺口之后，需要选择相应的能力建设方式。</p>
+<p>从工程实现的角度，我将能力生产归纳为四种操作：能力获取、能力优化、能力编译和能力组合。</p>
+<p>我们以一个智能库存管理系统的演进过程为例。</p>
+<p>最初，系统具备库存查询、销量统计和库存异常分析能力，能够辅助企业了解当前的库存状况。</p>
+<h3 id="ch-04-h1">能力获取</h3>
+<p>随着业务需求的发展，企业希望系统不仅能够分析当前库存，还能够预测未来的缺货风险。</p>
+<p>通过分析业务目标与现有能力之间的差距，系统可以识别出缺失的需求预测、采购周期计算和库存仿真能力，并形成相应的建设任务。</p>
+<p>这些能力可以通过知识蒸馏、外部能力接入，或者 AI Coding 与自动化研发流程获得。经过验证后，以标准化的资产契约注册到能力目录。</p>
+<p>能力获取的关键，是将业务目标转化为具体的能力建设需求，并将软件研发体系纳入能力演进闭环。</p>
+<h3 id="ch-04-h2">能力优化</h3>
+<p>具备库存风险预测能力之后，系统可以根据实际运行反馈，进一步改善预测方法和分析策略。</p>
+<p>例如，通过对比预测准确与预测失误的任务，发现现有分析方法对促销活动、季节变化和供应周期波动的考虑不足。</p>
+<p>这里有两种值得参考的机制。</p>
+<p>一种是 ExpeL 所采用的对照式经验学习，从具有可比性的执行轨迹中提取候选经验。</p>
+<p>另一种是 GEPA 所体现的候选搜索思想，根据运行反馈生成多个改进方案，通过历史数据、典型任务和边界场景进行对比验证。</p>
+<p>在工程上，需要明确优化目标、可修改范围、评价标准、资源预算和停止条件。用于生成和筛选候选方案的样本，必须与最终验收样本分离，避免过拟合。</p>
+<p>能力优化的核心，是建立基于运行证据的实验机制，使能力改进从经验判断转向可验证的工程过程。</p>
+<h3 id="ch-04-h3">能力编译</h3>
+<p>Agent 将部分原本发生在软件开发阶段的逻辑设计，推迟到了任务运行阶段。能力编译则是将其中已经成熟的执行逻辑重新固化为软件资产。</p>
+<p>例如，通过比较多次库存风险分析的执行轨迹，识别稳定的工具调用、执行顺序和数据依赖，将仓库、商品和分析周期提取为输入参数，生成候选 Workflow。</p>
+<p>其中，明确的计算逻辑可以封装为确定性程序，依赖业务情境的异常分析则保留 Agent 节点。</p>
+<p>历史轨迹中的成功步骤未必都是必要步骤，需要验证其必要性，并补充业务约束、适用条件和未覆盖的异常分支，例如盘点冻结。候选流程经过验证后注册为正式能力。后续同类任务优先复用已有流程，超出适用范围时再进行动态规划。</p>
+<p>能力编译的核心，是将重复发生的运行时求解活动转化为可复用的软件能力，降低后续任务的推理与执行成本。</p>
+<h3 id="ch-04-h4">能力组合</h3>
+<p>当系统已经具备库存分析、需求预测和风险评估能力后，就可以进一步结合采购管理系统已有的供应商评价、采购价格和交付周期等能力，形成采购补货决策与供应链异常处理能力。</p>
+<p>这里不需要重新建设所有底层功能，而是通过能力发现、契约匹配和流程编排，将已有能力组织为新的业务能力。</p>
+<p>新形成的组合能力，也可以作为独立资产注册，参与下一轮能力建设。</p>
+<p>这要求 Tool、Skill 和 Workflow 独立于具体 Agent 实例进行管理，并具备明确的能力契约和组合机制。</p>
+<p>这就是能力复利的工程基础：已有能力不仅能够降低业务执行成本，还能够降低新能力的建设成本。</p>
+<p>通过这四种演进操作，系统可以持续扩展能力边界、改善能力质量、降低执行成本，并利用已有能力建设更复杂的业务能力。</p>
+<h2 id="ch-05">05｜资产生命周期建设：控制演进过程中的系统复杂度</h2>
+<p>自演进系统需要平衡两种工程债务。</p>
+<p>一种是推理债务，已经掌握的方法没有得到有效复用，导致系统持续进行重复检索、规划和推理。</p>
+<p>另一种是知识债务，能力资产不断积累，逐渐产生内容重复、知识冲突、检索干扰和维护负担。</p>
+<p>能力沉淀能够减少推理债务，但低质量的沉淀又会增加知识债务。</p>
+<p>例如，十次任务产生的十份经验，最终可能只需要对已有 Skill 进行一次修订。新的确定性业务接口上线后，原有的部分执行方法也应该随之淘汰。</p>
+<p>因此，能力生产必须与资产治理同步进行，建立覆盖新增、修订、合并、替换和淘汰的生命周期机制。</p>
+<p>工程上可以复用 Git、资产注册表以及现有的测试发布体系，实现候选资产与正式资产的隔离、版本管理和分类验证，并通过回归测试防止局部优化造成其他业务能力退化。</p>
+<p>正式资产则根据实际消费效果、来源变化、依赖变更和定期复验，决定是否继续保留。</p>
+<p>评价系统的演进效果，主要关注三个维度：业务处理质量是否提高，单位任务的综合成本是否下降，能够可靠处理的业务范围是否扩大。</p>
+<p>自演进系统追求的不是资产数量的增长，而是能力结构的持续改善。</p>
+<h2 id="ch-06">06｜持续演进建设：让能力生产成为系统运行机制</h2>
+<p>将前面的工程机制组织起来，就形成了我们第一期提出的双闭环架构。</p>
+<p>业务运行闭环消费已有能力，能力演进闭环则根据业务目标和运行证据，完成能力缺口诊断、候选资产建设、验证与发布。</p>
+<p>两个闭环通过运行证据和能力资产连接，拥有独立的执行生命周期。</p>
+<p>在工程实现上，能力演进本身也可以被定义为一种任务，复用已有的任务管理、Workflow Runtime、Agent Service 和软件研发体系，由定时任务、业务事件或人工反馈触发。</p>
+<p>在此基础上，我们还可以进一步实现应用侧的递归自改进，也就是 RSI。</p>
+<figure class="sr-fig" id="fig-rsi">
+<a class="sr-fig-open" href="frames/fig-rsi.png" target="_blank" rel="noopener" title="点开看原图"><img src="frames/fig-rsi.png" alt="两层环之上浮出第三层「递归自改进 RSI」；知识蒸馏、缺口诊断、候选生成、实验验证四张能力卡从第二层抬到第三层，翻面显示「也是软件能力 → 演进对象」" loading="lazy"></a>
+<figcaption>递归自改进：生产机制自身也进入演进</figcaption>
+</figure>
+<p>知识蒸馏、缺口诊断、候选生成和实验验证，本身也是软件能力，因此同样可以成为演进对象。</p>
+<p>例如，系统可以根据历史经验的复用效果，优化经验提取 Skill；根据测试的缺陷发现能力，改善测试生成策略。</p>
+<p>当这些改进能够进一步提升后续能力生产的质量与效率时，就具备了递归自改进的特征。</p>
+<p>能力生产系统既是能力的生产者，也是能力建设的对象。</p>
+<p>但递归演进必须具有独立的治理边界。演进任务在隔离环境中建设和验证候选资产，不直接修改正式运行资产。生产方法和验证工具可以演进，业务授权、验收标准和发布权限则不能由被评价对象自行修改。</p>
+<p>实际落地时，可以从两个 SOP 开始：</p>
+<p>一个是初始知识蒸馏 SOP，负责将企业已有资产转化为软件能力。</p>
+<p>另一个是周期性能力改进 SOP，负责从运行反馈中识别能力缺口，组织能力建设、验证与发布。</p>
+<p>随着评价机制和资产治理逐渐成熟，可以允许低风险资产在通过独立验证和预授权发布条件后自动更新，高风险变更仍须人工审批，并保留版本回滚能力。</p>
+<p>至此，软件不仅具备了解决业务问题的能力，也具备了持续建设能力，以及改善能力生产机制自身的能力。</p>
+<p>这就是我所理解的应用侧软件自演进。</p>
+<p>下一期，我们继续讨论：从 Agent 到 Intelligence Service——企业软件的智能层设计。</p>
+</div>
+<aside class="sr-watch" aria-label="观看视频">
+<div class="sr-watch-copy">
+<p class="sr-watch-kicker">观看视频</p>
+<p class="sr-watch-lead">本期的口播与动画成片发布在抖音：<strong>FS.IO</strong>（抖音号 FreezeSoul）。</p>
+<p class="sr-watch-hint is-desktop">打开抖音扫一扫</p>
+<p class="sr-watch-hint is-mobile">长按保存图片，再打开抖音扫一扫，从相册识别</p>
+</div>
+<img class="sr-watch-qr" src="../../media/douyin.png" alt="抖音码：FS.IO（抖音号 FreezeSoul）">
+</aside>
+<nav class="sr-pager" aria-label="前后各期">
+<a class="sr-pager-link is-prev" href="../05/index.html"><span>上一期</span><strong>Agent 时代，软件究竟应该以什么形态存在？</strong></a>
+<a class="sr-pager-link is-next" href="../07/index.html"><span>下一期</span><strong>从 Agent 到 Intelligence Service——企业软件的智能层设计</strong></a>
+</nav>
+</article>
+</main>
+<aside class="sr-outline" aria-label="本页目录">
+<div class="sr-outline-inner">
+<p class="sr-outline-title">本页目录</p>
+<ol>
+<li class="sr-outline-2"><a href="#ch-01">01｜从解决问题，到建设解决问题的能力</a></li>
+<li class="sr-outline-2"><a href="#ch-02">02｜初始能力建设：企业级知识蒸馏</a></li>
+<li class="sr-outline-2"><a href="#ch-03">03｜运行反馈建设：发现真正的能力缺口</a></li>
+<li class="sr-outline-2"><a href="#ch-04">04｜能力生产建设：改善已有能力，获得新的能力</a></li>
+<li class="sr-outline-3"><a href="#ch-04-h1">能力获取</a></li>
+<li class="sr-outline-3"><a href="#ch-04-h2">能力优化</a></li>
+<li class="sr-outline-3"><a href="#ch-04-h3">能力编译</a></li>
+<li class="sr-outline-3"><a href="#ch-04-h4">能力组合</a></li>
+<li class="sr-outline-2"><a href="#ch-05">05｜资产生命周期建设：控制演进过程中的系统复杂度</a></li>
+<li class="sr-outline-2"><a href="#ch-06">06｜持续演进建设：让能力生产成为系统运行机制</a></li>
+</ol>
+</div>
+</aside>
+</div>
+<footer class="sr-footer"><p>© FS.IO · <a href="../">AI 原生软件：架构与演进</a></p></footer>
+
+<script src="../../assets/site.js?v=9fed86474fc8" defer></script>
+</body>
+</html>

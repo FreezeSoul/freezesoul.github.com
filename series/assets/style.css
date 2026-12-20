@@ -432,6 +432,23 @@ button {
   margin: 36px 0 40px;
 }
 
+/* 图可以点开看原图：链接本身不带下划线，鼠标移上去给一圈强调色示意可点 */
+.sr-fig-open {
+  display: block;
+}
+
+.sr-fig-open:hover {
+  text-decoration: none;
+}
+
+.sr-fig-open img {
+  transition: border-color 0.15s ease-out;
+}
+
+.sr-fig-open:hover img {
+  border-color: var(--sr-accent);
+}
+
 .sr-fig img {
   width: 100%;
   border: 1px solid var(--sr-line-strong);
@@ -609,12 +626,12 @@ button {
   border-color: var(--sr-accent);
 }
 
-/* 分期卡片的封面：创作者的横版封面是成组设计稿（4:3，上下各有一条信息），完整显示、不裁切。
-   图框统一 4:3，让一排卡片的文字对齐；比它宽的图（比如成片封面帧）居中留边。 */
+/* 分期卡片的封面：统一用横屏图框（16:9），创作者的横版封面（4:3，上下各有一条信息）整张缩小放进框里居中，
+ *  不裁切；一排卡片的图框等大，文字对齐。比框宽的图也整张放进来。 */
 .sr-card-cover {
   display: block;
   overflow: hidden;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 16 / 9;
   border-radius: 8px;
   background: var(--sr-raised);
 }
