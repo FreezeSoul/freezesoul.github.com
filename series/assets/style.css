@@ -662,17 +662,33 @@ button {
   dominant-baseline: central;
 }
 
-/* 首页的系列简介：说清这个系列在讲什么 */
+/* 首页的系列简介：一问一句脉络。竖线引出，与下方卡片的边框区分开 */
 .sr-home-lead {
-  max-width: 760px;
+  max-width: 720px;
   margin: 0 0 36px;
-  color: var(--sr-text-2);
-  font-size: 17px;
-  line-height: 1.9;
+  padding-left: 22px;
+  border-left: 2px solid var(--sr-accent);
 }
 
 .sr-home-lead p {
-  margin: 0 0 0.8em;
+  margin: 0;
+  color: var(--sr-text-2);
+  font-size: 16px;
+  line-height: 1.85;
+  /* 中文按标点断行，不在词中间折断；pretty 兜住末行孤字 */
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  text-wrap: pretty;
+}
+
+.sr-home-lead p:first-child {
+  color: var(--sr-text);
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.sr-home-lead p + p {
+  margin-top: 0.7em;
 }
 
 .sr-cards {
@@ -767,6 +783,10 @@ button {
   color: var(--sr-text-2);
   font-size: 14px;
   line-height: 1.7;
+  /* 中文按标点断行，不在词中间折断 */
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  text-wrap: pretty;
 }
 
 .sr-card-meta {
