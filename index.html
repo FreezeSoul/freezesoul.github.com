@@ -281,12 +281,15 @@ body_class: home
             </ul>
         </section>
 
+        {% comment %} 技能库数字随 _data/mediastack.json 自动更新；头条数字只给量级 {% endcomment %}
+        {% assign ms_items = site.data.mediastack.items %}
+        {% assign ms_picks = ms_items | where_exp: "x", "x.pick" %}
         <a class="rail-project" href="{{ '/mediastack/' | prepend: site.baseurl }}">
             <div class="rail-project-head"><span>FEATURED PROJECT</span><span aria-hidden="true">↗</span></div>
             <div class="project-glyph" aria-hidden="true"><i></i><i></i><i></i></div>
             <h3>MediaStack</h3>
-            <p>面向中文自媒体工作流的 Agent Skills、MCP Server 与工具导航。</p>
-            <div class="rail-project-stats"><span><b>6</b> 能力域</span><span><b>4</b> 级可用性</span><span><b>3</b> 种形态</span></div>
+            <p>精选 Agent Skills 目录：从工程方法论、设计审美，到写作、视频与知识蒸馏。</p>
+            <div class="rail-project-stats"><span><b>{{ site.data.mediastack.groups | size }}</b> 个方向</span><span><b>{{ ms_items | size | divided_by: 10 | times: 10 }}+</b> 个技能</span><span><b>{{ ms_picks | size }}</b> 个首选</span></div>
         </a>
 
         <section class="rail-section rail-about">
