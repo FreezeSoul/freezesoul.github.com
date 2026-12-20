@@ -623,27 +623,14 @@ button {
 /* 首页的系列简介：说清这个系列在讲什么 */
 .sr-home-lead {
   max-width: 760px;
-  margin: 0 0 24px;
+  margin: 0 0 36px;
   color: var(--sr-text-2);
   font-size: 17px;
   line-height: 1.9;
 }
 
 .sr-home-lead p {
-  margin: 0 0 1em;
-}
-
-/* 进度与体例说明，放在简介下面 */
-.sr-home-note {
-  max-width: 760px;
-  margin: 0 0 36px;
-  padding: 14px 18px;
-  border: 1px solid var(--sr-line);
-  border-radius: var(--sr-radius);
-  background: var(--sr-surface);
-  color: var(--sr-text-3);
-  font-size: 14px;
-  line-height: 1.75;
+  margin: 0 0 0.8em;
 }
 
 .sr-cards {

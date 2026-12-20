@@ -4,9 +4,9 @@
 右侧画一对相切的双环，左侧是系列名与说明，底部一行七期主题标签。
 
 新增或更新期数时，要改三处：
-  1) 左上小字里的「共 N 期 · 已更新 M 期」；
+  1) 左上小字里的期数；
   2) 底部 topics 列表（每期一个主题标签，按期序）；
-  3) 页面上 series/ai-native-software/index.html 里的同名文案与 meta description。
+  3) 页面上 series/ai-native-software/index.html 里的 kicker 与 meta description。
 改完直接 python -I tools/make_series_cover.py 重新生成 series/ai-native-software/cover.png。
 """
 import math
@@ -78,7 +78,7 @@ def main():
 
     # ── 左侧：系列名 ───────────────────────────────────────────────
     d.text((90, 76), "FSIO'S CODE MATRIX", font=font(REG, 19), fill=TEXT3)
-    d.text((90, 108), "系列 · 共 10 期 · 已更新 7 期", font=font(REG, 19), fill=TEXT3)
+    d.text((90, 108), "系列 · 7 期", font=font(REG, 19), fill=TEXT3)
 
     f_title = font(BOLD, 62)
     x = 90
