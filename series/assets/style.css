@@ -605,19 +605,61 @@ button {
   grid-template-columns: var(--sr-nav-w) minmax(0, 1fr);
 }
 
+/* 系列首页上，系列名只留正文 h1 一处：页眉面包屑与侧栏的系列名都与标题重复，收起来 */
+.sr-shell-home .sr-crumb,
+.sr-shell-home .sr-nav-series {
+  display: none;
+}
+
 .sr-home-head {
   margin-bottom: 28px;
 }
 
-/* 系列封面图：同时也是分享卡片的图，放在标题正下方 */
-.sr-home-poster {
-  display: block;
-  width: 100%;
+/* 首页标题：标题与「运行/演进」双环标记并排，窄屏时标记换行落到下一行 */
+.sr-home-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+  max-width: 820px;
+}
+
+.sr-home-title h1 {
+  flex: 1 1 320px;
+  min-width: 0;
+  margin: 0;
+}
+
+.sr-home-mark {
+  flex: 0 0 auto;
+  width: 190px;
   height: auto;
-  margin-bottom: 36px;
-  border: 1px solid var(--sr-line-strong);
-  border-radius: 14px;
-  background: var(--sr-surface);
+  margin-left: auto;
+}
+
+.sr-mark-ring {
+  fill: none;
+  stroke: var(--sr-line-strong);
+  stroke-width: 2.5;
+}
+
+.sr-mark-arc {
+  fill: none;
+  stroke: var(--sr-accent);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+
+.sr-mark-dot {
+  fill: var(--sr-accent);
+}
+
+.sr-mark-label {
+  fill: var(--sr-text-2);
+  font-family: var(--sr-sans);
+  font-size: 15px;
+  text-anchor: middle;
+  dominant-baseline: central;
 }
 
 /* 首页的系列简介：说清这个系列在讲什么 */
@@ -834,6 +876,10 @@ button {
 }
 
 @media (max-width: 560px) {
+  .sr-home-mark {
+    width: 150px;
+  }
+
   .sr-watch {
     grid-template-columns: minmax(0, 1fr);
     justify-items: center;
