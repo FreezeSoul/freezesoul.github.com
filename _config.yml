@@ -1,5 +1,5 @@
 # Site settings
-title: FreezeSoul's Code Matrix
+title: FSIO's Code Matrix
 meta_description: 记录 AI Agent、工程架构与开发工具的实践与思考
 baseurl: "" # Subpath, e.g. /blog/
 url: "https://www.diginfo.me" # Base protocol and hostname
