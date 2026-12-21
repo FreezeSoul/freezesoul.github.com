@@ -1,19 +1,19 @@
 #!/usr/bin/env node
-/* 刷新 MediaStack 技能库的仓库数据（星数、展示值、最近推送月份）。
+/* 刷新 SkillStack 技能库的仓库数据（星数、展示值、最近推送月份）。
  *
- * 数据在 _data/mediastack.json，页面通过 site.data 注入 `const D = ...`。
+ * 数据在 _data/skills.json，页面经 site.data 注入 window.SKILLS_DATA，由 js/skills.js 渲染。
  * 本脚本用一次 GitHub GraphQL 查询拿全部仓库的真实数据，只更新
  * s（星数）/ sl（"24.2k" 展示值）/ u（pushedAt 所在月份）三个字段，
  * 其余字段原样保留；查不到的仓库（改名/删除）保留旧值并告警。
  *
- * 用法：GITHUB_TOKEN=xxx node tools/refresh-mediastack.js
+ * 用法：GITHUB_TOKEN=xxx node tools/refresh-skills.js
  * 本地无环境变量时回退 `gh auth token`；CI 里由定时 Action 调用。
  */
 const fs = require('fs');
 const path = require('path');
 const { execSync } = require('child_process');
 
-const DATA = path.join(__dirname, '..', '_data', 'mediastack.json');
+const DATA = path.join(__dirname, '..', '_data', 'skills.json');
 
 (async () => {
   const db = JSON.parse(fs.readFileSync(DATA, 'utf8'));
@@ -38,7 +38,7 @@ const DATA = path.join(__dirname, '..', '_data', 'mediastack.json');
     headers: {
       'Content-Type': 'application/json',
       Authorization: `Bearer ${token}`,
-      'User-Agent': 'mediastack-refresh',
+      'User-Agent': 'skills-refresh',
     },
     body: JSON.stringify({ query }),
   });

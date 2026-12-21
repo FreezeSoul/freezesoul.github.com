@@ -9,7 +9,7 @@
       {% endif %}
 
       {% if site.pages %}
-          {% assign ignore = "404.html|index.html|feed.xml|sitemap.html|sitemap.xml|sent.html" | split: "|" %}
+          {% assign ignore = "404.html|index.html|feed.xml|sitemap.html|sitemap.xml|sent.html|skills.html|mediastack.html" | split: "|" %}
           {% for page in site.pages %}
               {% assign ignore_pagination = page.path | split: "/" %}
 
@@ -18,7 +18,8 @@
               {% endunless %}
           {% endfor %}  
       {% endif %}
-      <url><loc>{{ site.url }}{{ '/mediastack/' | prepend: site.baseurl }}</loc><lastmod>2026-11-26</lastmod></url>
+      <!-- 技能库：带固定 lastmod 手工列出；mediastack.html 只是迁移用的过渡页，不进站点地图 -->
+      <url><loc>{{ site.url }}{{ '/skills/' | prepend: site.baseurl }}</loc><lastmod>2026-12-21</lastmod></url>
 
       <!-- 系列单元：静态目录，不在 site.pages 里，手工列出 -->
       <url><loc>{{ site.url }}{{ '/series/ai-native-software/' | prepend: site.baseurl }}</loc><lastmod>2026-12-20</lastmod></url>

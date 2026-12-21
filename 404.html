@@ -8,13 +8,14 @@ layout: default
     <p>We couldn't find what you were looking for!</p>
 </article>
 <script>
-  // 旧路径迁移：页面地址统一为目录式后，旧链接在此兜底跳转
+  // 旧路径迁移：页面地址统一为目录式后，旧链接在此兜底跳转（保留查询参数与锚点，如 ?embed=1）
   (function () {
     var map = {
       '/nav.html': '/nav/',
-      '/mediastack.html': '/mediastack/'
+      '/mediastack.html': '/skills/',
+      '/skills.html': '/skills/'
     };
     var to = map[window.location.pathname];
-    if (to) window.location.replace(to);
+    if (to) window.location.replace(to + window.location.search + window.location.hash);
   })();
 </script>

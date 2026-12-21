@@ -16,7 +16,8 @@ layout: default
         {% endif %}
 
         {% if site.pages %}
-            {% assign ignore = "404.html|index.html|feed.xml|sitemap.html|sitemap.xml|sent.html" | split: "|" %}
+            {% comment %}skills.html 只在下方 Products 列一次；mediastack.html 是迁移用的过渡页 {% endcomment %}
+            {% assign ignore = "404.html|index.html|feed.xml|sitemap.html|sitemap.xml|sent.html|skills.html|mediastack.html" | split: "|" %}
             <h3>Pages</h3>
             <ul>
             {% for page in site.pages %}
@@ -30,7 +31,7 @@ layout: default
         {% endif %}
         <h3>Products</h3>
         <ul>
-            <li><a href="{{ '/mediastack/' | prepend: site.baseurl }}">MediaStack · 精选技能库</a></li>
+            <li><a href="{{ '/skills/' | prepend: site.baseurl }}">SkillStack · 精选技能库</a></li>
         </ul>
 
         <h3>系列</h3>

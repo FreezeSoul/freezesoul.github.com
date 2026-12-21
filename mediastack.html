@@ -1,189 +1,25 @@
 ---
-layout: default
-title: 技能库 · 精选 Agent Skills
 permalink: /mediastack/
-body_class: layout-mediastack
-excerpt: 精选 Agent Skills 目录，按工程方法论、设计与游戏、文档演示、写作、视频、联网调研与知识蒸馏分组，逐条标明成本、许可证与安装方式。
 ---
-
-<div class="ms">
-    <nav class="ms-subnav" aria-label="页内导航">
-        <span class="ms-live"><i></i><span id="msLive">已收录</span></span>
-        <span class="ms-subnav-links" id="msSubnav">
-            <a href="#groups">分组</a>
-            <a href="#paths">入门路线</a>
-            <a href="#library">技能库</a>
-            <a href="#notes">选型须知</a>
-            <a href="#about">关于</a>
-        </span>
-    </nav>
-
-    <section class="ms-hero">
-        <div>
-            <div class="ms-eyebrow">CURATED · AGENT SKILLS · 逐条核验</div>
-            <h1>把 <span id="msHeroTotal">70+</span> 个值得装的 Agent 技能<br>整理成一套<span class="ms-grad">按方向分组的目录</span></h1>
-            <p class="ms-hero-sub">从工程方法论、设计与审美，到写作、视频、联网调研和知识蒸馏。只收仍在维护、或确有不可替代价值的社区作品，每一条都标明成本、许可证与安装方式。</p>
-            <div class="ms-cta">
-                <a class="ms-btn is-primary" href="#library">进入技能库 <span aria-hidden="true">→</span></a>
-                <a class="ms-btn is-ghost" href="#paths">按目标入门</a>
-                <a class="ms-btn is-ghost" href="#notes">选型须知</a>
-            </div>
-            <div class="ms-hero-facts"><span><b id="msFactGroups">9</b> 个方向</span><span><b id="msFactPicks">28</b> 个首选</span><span>星数每周自动刷新</span></div>
-        </div>
-        <aside class="ms-panel" aria-label="各方向收录数量">
-            <div class="ms-panel-head"><span>方向分布</span><span class="ms-pill">按收录数</span></div>
-            <div id="msDist"></div>
-        </aside>
-    </section>
-
-    <section class="ms-section" id="overview" style="margin-top: 8px">
-        <div class="ms-kpis" id="msKpis"></div>
-    </section>
-
-    <section class="ms-section" id="groups">
-        <div class="ms-sec-head">
-            <div>
-                <div class="ms-kicker">GROUPS</div>
-                <h2 id="msGroupsTitle">九个方向</h2>
-                <p>先看每个方向解决什么问题、首选是谁，再决定往哪儿深入。点任意一张卡，进入该组的完整清单。</p>
-            </div>
-            <span class="ms-sec-num" id="msGroupsNum"></span>
-        </div>
-        <div class="ms-groups" id="msGroupGrid"></div>
-    </section>
-
-    <section class="ms-section" id="paths">
-        <div class="ms-sec-head">
-            <div>
-                <div class="ms-kicker">STARTER PATHS</div>
-                <h2>按目标入门</h2>
-                <p>不知道从哪装起？选一个你最近想解决的问题，这里给出几个可以直接装的技能，外加一句提醒。</p>
-            </div>
-            <span class="ms-sec-num" id="msPathsNum"></span>
-        </div>
-        <div class="ms-picker">
-            <div class="ms-picker-tabs" id="msPathTabs" role="tablist"></div>
-            <div class="ms-picker-body" id="msPathBody"></div>
-        </div>
-    </section>
-
-    <section class="ms-section" id="library">
-        <div class="ms-sec-head">
-            <div>
-                <div class="ms-kicker">SKILL LIBRARY</div>
-                <h2>技能库</h2>
-                <p>全部条目的档案：能力描述、成本与风险备注、许可证、热度、更新时间和安装命令。默认按方向分组，首选排在每组最前。</p>
-            </div>
-            <span class="ms-sec-num" id="msLibTotal"></span>
-        </div>
-        <div class="ms-library">
-            <div class="ms-toolbar">
-                <div class="ms-frow"><span class="fl">方向</span><div class="ms-chips" id="msFCat"></div></div>
-                <div class="ms-frow"><span class="fl">筛选</span><div class="ms-chips" id="msFTier"></div><div class="ms-chips" id="msFToggle"></div></div>
-                <div class="ms-controls">
-                    <input class="ms-search" type="search" id="msQ" placeholder="搜索名称或关键词，如 公众号、TDD、AGPL、知识图谱" autocomplete="off" spellcheck="false">
-                    <select class="ms-select" id="msSort" aria-label="排序方式">
-                        <option value="group">按方向</option>
-                        <option value="stars">按热度</option>
-                        <option value="upd">按更新时间</option>
-                    </select>
-                    <div class="ms-seg" id="msView">
-                        <button type="button" data-v="grid" class="is-on">卡片</button><button type="button" data-v="compact">紧凑</button>
-                    </div>
-                </div>
-            </div>
-            <div class="ms-count" id="msCount"></div>
-            <div class="ms-grid" id="msGrid"></div>
-        </div>
-    </section>
-
-    <section class="ms-section" id="notes">
-        <div class="ms-sec-head">
-            <div>
-                <div class="ms-kicker">BEFORE YOU INSTALL</div>
-                <h2>选型须知</h2>
-                <p>这个库怎么筛，以及装之前该看什么。许可证与成本是最容易被忽略、代价却最高的部分。</p>
-            </div>
-            <span class="ms-sec-num" id="msNotesNum"></span>
-        </div>
-        <div class="ms-notes">
-            <div class="ms-note">
-                <h3>这个库怎么筛</h3>
-                <p class="sub">收什么，不收什么</p>
-                <ol>
-                    <li><b>只收仍在维护、或确有不可替代价值的。</b>近三个月没有提交，又没有独特之处的，不收。</li>
-                    <li><b>不收厂商官方技能包。</b>它们在各自的官方仓库里就能找到，这里只收社区里用心推进的作品。</li>
-                    <li><b>不收量贩式合集。</b>动辄几百上千个技能的包，没法逐条核验。</li>
-                    <li><b>不收纯营销外壳、付费 API 的薄封装</b>，以及教人关掉权限校验的项目。</li>
-                    <li><b>不收需要账号登录态去自动发布或抓取的项目。</b>条款与封号风险，不该由一份「推荐」来背书。</li>
-                </ol>
-            </div>
-            <div class="ms-note">
-                <h3>装之前看三件事</h3>
-                <p class="sub">每个条目的备注里都有线索</p>
-                <ul>
-                    <li><b>危险命令：</b>SKILL.md 与随包脚本里有没有 <code>curl | bash</code>、往 settings 写权限规则、每次工具调用都触发的 hook。</li>
-                    <li><b>成本：</b>要不要 API key、要不要登录、按次计费还是额度制。本库用「开箱即用 / 需 key 或依赖」两档标注，细节写在备注里。</li>
-                    <li><b>许可证：</b>AGPL / GPL 的传染性、CC BY-NC 的禁商用，以及 README 写 MIT 却没有 LICENSE 文件的情况。</li>
-                </ul>
-            </div>
-        </div>
-
-        <div class="ms-license">
-            <h3>许可证需要留意的项目</h3>
-            <p class="sub" id="msLicSub"></p>
-            <table class="ms-table">
-                <thead><tr><th>项目</th><th>许可证</th><th>选型提示</th></tr></thead>
-                <tbody id="msLicBody"></tbody>
-            </table>
-        </div>
-    </section>
-
-    <section class="ms-section" id="about">
-        <div class="ms-sec-head">
-            <div>
-                <div class="ms-kicker">ABOUT &amp; DATA</div>
-                <h2>关于技能库</h2>
-                <p>一个面向中文开发者、值得长期跟随的 Agent Skills 目录。数据口径、字段定义与维护方式都在这里。</p>
-            </div>
-            <span class="ms-sec-num">v2026.12</span>
-        </div>
-        <div class="ms-about">
-            <div class="ms-about-card">
-                <h3>收录范围与数据说明</h3>
-                <p>技能库收录值得长期跟随的 <b>Agent Skills、工作流框架与配套工具</b>，覆盖工程方法论、设计与游戏、文档与演示、专业领域、写作与内容、图文与封面、视频与动效、联网与调研、知识蒸馏九个方向。</p>
-                <p>每个条目按统一字段建档：能力描述、成本与风险备注、成本分级、交付形态、是否中文原生、是否首选、许可证、热度、最近更新时间、安装命令。<b>热度以 star 数表示</b>，每周由 GitHub Actions 自动刷新，只作相对参考，不是质量指标。</p>
-                <p>所有统计数字均由库内数据实时计算，页面与数据始终一致。新增条目前会通读 README 并核对 LICENSE 文件；停更、归档或改换许可的条目，会在复核时移出。</p>
-                <p class="fine">页面内容与选型建议仅作技术参考，不构成法律意见；许可证以各仓库的 LICENSE 文件为准。</p>
-            </div>
-            <div class="ms-about-card">
-                <h3>字段口径与术语</h3>
-                <dl class="ms-kv">
-                    <dt>开箱即用</dt><dd>不需要 API key 和账号，也不需要 agent 之外的环境，装上就能跑。</dd>
-                    <dt>需 key / 依赖</dt><dd>需自备 API key 或付费服务，或需 Node / Python / ffmpeg / Playwright 等本地依赖。</dd>
-                    <dt>首选</dt><dd>每个方向里最值得先试的几个。</dd>
-                    <dt>中文原生</dt><dd>技能内容以中文写成，或专门适配了中文平台与文风。</dd>
-                    <dt>Agent Skill</dt><dd>含 SKILL.md 的目录，agent 按需加载的指令与脚本包，一般放 <code>~/.claude/skills/&lt;name&gt;/</code>。</dd>
-                    <dt>工作流框架</dt><dd>自带 CLI 或安装器，会生成或编排一整套技能与命令，如 OpenSpec、BMAD、GSD、Trellis。</dd>
-                    <dt>配套工具</dt><dd>CLI、桌面应用或独立服务，需自己包一层才能被 agent 调用。</dd>
-                    <dt>规则文件</dt><dd>单个 CLAUDE.md 一类的配置文件，不是 SKILL.md。</dd>
-                </dl>
-            </div>
-        </div>
-    </section>
-
-    <footer class="ms-foot">
-        <div class="fb">
-            <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
-                <rect x="2" y="2" width="28" height="28" rx="8" fill="var(--accent)" opacity=".12"/>
-                <path d="M8 21V11l8 6 8-6v10" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M8 25h16" stroke="var(--success)" stroke-width="2.2" stroke-linecap="round"/>
-            </svg>
-            MediaStack · 精选技能库
-        </div>
-        <div>数据版本 v2026.12 · 收录 <span id="msFootTotal">0</span> 个技能 · <span id="msFootGroups">9</span> 个方向</div>
-        <div>星数每周自动刷新 · 技术参考，不构成法律意见</div>
-    </footer>
-</div>
-
-<script>window.MS_DATA = {{ site.data.mediastack | jsonify }};</script>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>技能库已迁移到 /skills/</title>
+    <link rel="canonical" href="{{ '/skills/' | prepend: site.baseurl | prepend: site.url }}">
+    <!-- 技能库原名 MediaStack，2026-12 改名为 SkillStack 并迁到 /skills/。
+         本页只做过渡：保留查询参数（如外站嵌入用的 ?embed=1）与锚点后跳转。 -->
+    <script>
+      (function () {
+        var to = '{{ "/skills/" | prepend: site.baseurl }}';
+        try { location.replace(to + location.search + location.hash); } catch (e) {}
+      })();
+    </script>
+    <noscript><meta http-equiv="refresh" content="0; url="{{ '/skills/' | prepend: site.baseurl }}"></noscript>
+</head>
+<body>
+    <p>技能库已迁移，正在跳转到 <a href="{{ '/skills/' | prepend: site.baseurl }}">{{ '/skills/' | prepend: site.baseurl }}</a>。</p>
+</body>
+</html>
