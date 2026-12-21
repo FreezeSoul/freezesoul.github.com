@@ -58,8 +58,8 @@
   "items": [
     {
       "n": "mattpocock/skills",
-      "s": 353839,
-      "sl": "353.8k",
+      "s": 354223,
+      "sl": "354.2k",
       "u": "2026-12",
       "c": "eng",
       "t": "skill",
@@ -72,7 +72,7 @@
     },
     {
       "n": "Fission-AI/OpenSpec",
-      "s": 77477,
+      "s": 77516,
       "sl": "77.5k",
       "u": "2026-12",
       "c": "eng",
@@ -86,8 +86,8 @@
     },
     {
       "n": "obra/superpowers",
-      "s": 341325,
-      "sl": "341.3k",
+      "s": 341543,
+      "sl": "341.5k",
       "u": "2026-12",
       "c": "eng",
       "t": "skill",
@@ -100,7 +100,7 @@
     },
     {
       "n": "github/spec-kit",
-      "s": 156393,
+      "s": 156439,
       "sl": "156.4k",
       "u": "2026-12",
       "c": "eng",
@@ -114,8 +114,8 @@
     },
     {
       "n": "addyosmani/agent-skills",
-      "s": 125933,
-      "sl": "125.9k",
+      "s": 126010,
+      "sl": "126k",
       "u": "2026-12",
       "c": "eng",
       "t": "skill",
@@ -128,8 +128,8 @@
     },
     {
       "n": "affaan-m/ECC",
-      "s": 325777,
-      "sl": "325.8k",
+      "s": 325963,
+      "sl": "326k",
       "u": "2026-12",
       "c": "eng",
       "t": "skill",
@@ -142,8 +142,8 @@
     },
     {
       "n": "multica-ai/andrej-karpathy-skills",
-      "s": 242227,
-      "sl": "242.2k",
+      "s": 242321,
+      "sl": "242.3k",
       "u": "2026-04",
       "c": "eng",
       "t": "cfg",
@@ -156,7 +156,7 @@
     },
     {
       "n": "bmad-code-org/BMAD-METHOD",
-      "s": 57087,
+      "s": 57108,
       "sl": "57.1k",
       "u": "2026-12",
       "c": "eng",
@@ -170,7 +170,7 @@
     },
     {
       "n": "OthmanAdi/planning-with-files",
-      "s": 28702,
+      "s": 28707,
       "sl": "28.7k",
       "u": "2026-12",
       "c": "eng",
@@ -184,7 +184,7 @@
     },
     {
       "n": "EveryInc/compound-engineering-plugin",
-      "s": 26530,
+      "s": 26536,
       "sl": "26.5k",
       "u": "2026-12",
       "c": "eng",
@@ -198,8 +198,8 @@
     },
     {
       "n": "KKKKhazix/khazix-skills",
-      "s": 24319,
-      "sl": "24.3k",
+      "s": 24382,
+      "sl": "24.4k",
       "u": "2026-12",
       "c": "eng",
       "t": "skill",
@@ -212,7 +212,7 @@
     },
     {
       "n": "wanshuiyin/Auto-claude-code-research-in-sleep",
-      "s": 21099,
+      "s": 21126,
       "sl": "21.1k",
       "u": "2026-12",
       "c": "eng",
@@ -226,7 +226,7 @@
     },
     {
       "n": "microsoft/SkillOpt",
-      "s": 20123,
+      "s": 20149,
       "sl": "20.1k",
       "u": "2026-12",
       "c": "eng",
@@ -254,7 +254,7 @@
     },
     {
       "n": "mindfold-ai/Trellis",
-      "s": 15205,
+      "s": 15215,
       "sl": "15.2k",
       "u": "2026-09",
       "c": "eng",
@@ -268,8 +268,8 @@
     },
     {
       "n": "open-gsd/gsd-core",
-      "s": 12446,
-      "sl": "12.4k",
+      "s": 12454,
+      "sl": "12.5k",
       "u": "2026-12",
       "c": "eng",
       "t": "frame",
@@ -282,7 +282,7 @@
     },
     {
       "n": "tw93/Waza",
-      "s": 7748,
+      "s": 7749,
       "sl": "7.7k",
       "u": "2026-12",
       "c": "eng",
@@ -296,7 +296,7 @@
     },
     {
       "n": "antfu/skills",
-      "s": 6159,
+      "s": 6161,
       "sl": "6.2k",
       "u": "2026-12",
       "c": "eng",
@@ -310,8 +310,8 @@
     },
     {
       "n": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "s": 166066,
-      "sl": "166.1k",
+      "s": 166262,
+      "sl": "166.3k",
       "u": "2026-12",
       "c": "design",
       "t": "skill",
@@ -324,8 +324,8 @@
     },
     {
       "n": "Leonxlnx/taste-skill",
-      "s": 131691,
-      "sl": "131.7k",
+      "s": 131871,
+      "sl": "131.9k",
       "u": "2026-12",
       "c": "design",
       "t": "skill",
@@ -338,7 +338,7 @@
     },
     {
       "n": "alchaincyf/huashu-design",
-      "s": 32603,
+      "s": 32632,
       "sl": "32.6k",
       "u": "2026-12",
       "c": "design",
@@ -352,8 +352,8 @@
     },
     {
       "n": "gamedev-skills/awesome-gamedev-agent-skills",
-      "s": 16848,
-      "sl": "16.8k",
+      "s": 16968,
+      "sl": "17k",
       "u": "2026-12",
       "c": "design",
       "t": "skill",
@@ -366,8 +366,8 @@
     },
     {
       "n": "Nutlope/hallmark",
-      "s": 71685,
-      "sl": "71.7k",
+      "s": 71777,
+      "sl": "71.8k",
       "u": "2026-11",
       "c": "design",
       "t": "skill",
@@ -380,7 +380,7 @@
     },
     {
       "n": "Donchitos/Claude-Code-Game-Studios",
-      "s": 43866,
+      "s": 43907,
       "sl": "43.9k",
       "u": "2026-11",
       "c": "design",
@@ -394,8 +394,8 @@
     },
     {
       "n": "arjun988/blender-skills",
-      "s": 8811,
-      "sl": "8.8k",
+      "s": 8879,
+      "sl": "8.9k",
       "u": "2026-12",
       "c": "design",
       "t": "skill",
@@ -408,7 +408,7 @@
     },
     {
       "n": "0x0funky/agent-sprite-forge",
-      "s": 6918,
+      "s": 6929,
       "sl": "6.9k",
       "u": "2026-12",
       "c": "design",
@@ -422,8 +422,8 @@
     },
     {
       "n": "xikhar/papercraft",
-      "s": 5009,
-      "sl": "5k",
+      "s": 5051,
+      "sl": "5.1k",
       "u": "2026-12",
       "c": "design",
       "t": "skill",
@@ -436,8 +436,8 @@
     },
     {
       "n": "Graphify-Labs/graphify",
-      "s": 163223,
-      "sl": "163.2k",
+      "s": 163399,
+      "sl": "163.4k",
       "u": "2026-12",
       "c": "docs",
       "t": "tool",
@@ -450,8 +450,8 @@
     },
     {
       "n": "tt-a1i/archify",
-      "s": 112728,
-      "sl": "112.7k",
+      "s": 112865,
+      "sl": "112.9k",
       "u": "2026-12",
       "c": "docs",
       "t": "skill",
@@ -464,7 +464,7 @@
     },
     {
       "n": "op7418/guizang-ppt-skill",
-      "s": 31556,
+      "s": 31577,
       "sl": "31.6k",
       "u": "2026-10",
       "c": "docs",
@@ -478,7 +478,7 @@
     },
     {
       "n": "chuspeeism/dashi-ppt-skill",
-      "s": 11974,
+      "s": 11984,
       "sl": "12k",
       "u": "2026-11",
       "c": "docs",
@@ -492,7 +492,7 @@
     },
     {
       "n": "QingYunA/answer-me-with-html",
-      "s": 7055,
+      "s": 7063,
       "sl": "7.1k",
       "u": "2026-12",
       "c": "docs",
@@ -506,7 +506,7 @@
     },
     {
       "n": "markdown-viewer/skills",
-      "s": 3440,
+      "s": 3441,
       "sl": "3.4k",
       "u": "2026-10",
       "c": "docs",
@@ -520,8 +520,8 @@
     },
     {
       "n": "alchaincyf/huashu-report",
-      "s": 521,
-      "sl": "521",
+      "s": 520,
+      "sl": "520",
       "u": "2026-12",
       "c": "docs",
       "t": "skill",
@@ -534,8 +534,8 @@
     },
     {
       "n": "Imbad0202/academic-research-skills",
-      "s": 61304,
-      "sl": "61.3k",
+      "s": 61370,
+      "sl": "61.4k",
       "u": "2026-12",
       "c": "pro",
       "t": "skill",
@@ -548,7 +548,7 @@
     },
     {
       "n": "handsomestWei/patent-disclosure-skill",
-      "s": 14457,
+      "s": 14474,
       "sl": "14.5k",
       "u": "2026-12",
       "c": "pro",
@@ -562,8 +562,8 @@
     },
     {
       "n": "zhaoxuya520/reverse-skill",
-      "s": 46626,
-      "sl": "46.6k",
+      "s": 46653,
+      "sl": "46.7k",
       "u": "2026-12",
       "c": "pro",
       "t": "skill",
@@ -576,7 +576,7 @@
     },
     {
       "n": "xstongxue/best-skills",
-      "s": 3314,
+      "s": 3316,
       "sl": "3.3k",
       "u": "2026-12",
       "c": "pro",
@@ -590,8 +590,8 @@
     },
     {
       "n": "blader/humanizer",
-      "s": 82895,
-      "sl": "82.9k",
+      "s": 83073,
+      "sl": "83.1k",
       "u": "2026-12",
       "c": "write",
       "t": "skill",
@@ -604,8 +604,8 @@
     },
     {
       "n": "coreyhaines31/marketingskills",
-      "s": 67447,
-      "sl": "67.4k",
+      "s": 67517,
+      "sl": "67.5k",
       "u": "2026-12",
       "c": "write",
       "t": "skill",
@@ -618,7 +618,7 @@
     },
     {
       "n": "op7418/Humanizer-zh",
-      "s": 25284,
+      "s": 25327,
       "sl": "25.3k",
       "u": "2026-09",
       "c": "write",
@@ -632,7 +632,7 @@
     },
     {
       "n": "alchaincyf/huashu-skills",
-      "s": 2460,
+      "s": 2467,
       "sl": "2.5k",
       "u": "2026-12",
       "c": "write",
@@ -646,7 +646,7 @@
     },
     {
       "n": "zubair-trabzada/geo-seo-claude",
-      "s": 12411,
+      "s": 12420,
       "sl": "12.4k",
       "u": "2026-12",
       "c": "write",
@@ -660,7 +660,7 @@
     },
     {
       "n": "dontbesilent2025/dbskill",
-      "s": 11791,
+      "s": 11797,
       "sl": "11.8k",
       "u": "2026-12",
       "c": "write",
@@ -674,7 +674,7 @@
     },
     {
       "n": "zenstory-ai/oh-story-claudecode",
-      "s": 9607,
+      "s": 9622,
       "sl": "9.6k",
       "u": "2026-12",
       "c": "write",
@@ -688,7 +688,7 @@
     },
     {
       "n": "XBuilderLAB/cheat-on-content",
-      "s": 7761,
+      "s": 7769,
       "sl": "7.8k",
       "u": "2026-12",
       "c": "write",
@@ -702,7 +702,7 @@
     },
     {
       "n": "imraywang/wewrite",
-      "s": 3908,
+      "s": 3918,
       "sl": "3.9k",
       "u": "2026-12",
       "c": "write",
@@ -716,7 +716,7 @@
     },
     {
       "n": "AgriciDaniel/claude-blog",
-      "s": 3165,
+      "s": 3168,
       "sl": "3.2k",
       "u": "2026-12",
       "c": "write",
@@ -730,7 +730,7 @@
     },
     {
       "n": "LifelongLazyLearner/qu-ai-wei",
-      "s": 1166,
+      "s": 1174,
       "sl": "1.2k",
       "u": "2026-12",
       "c": "write",
@@ -758,7 +758,7 @@
     },
     {
       "n": "JimLiu/baoyu-skills",
-      "s": 28566,
+      "s": 28588,
       "sl": "28.6k",
       "u": "2026-11",
       "c": "visual",
@@ -772,7 +772,7 @@
     },
     {
       "n": "op7418/guizang-social-card-skill",
-      "s": 8590,
+      "s": 8600,
       "sl": "8.6k",
       "u": "2026-10",
       "c": "visual",
@@ -786,7 +786,7 @@
     },
     {
       "n": "isjiamu/gzh-design-skill",
-      "s": 4653,
+      "s": 4656,
       "sl": "4.7k",
       "u": "2026-10",
       "c": "visual",
@@ -800,7 +800,7 @@
     },
     {
       "n": "freestylefly/awesome-gpt-image-2",
-      "s": 36793,
+      "s": 36805,
       "sl": "36.8k",
       "u": "2026-12",
       "c": "visual",
@@ -814,7 +814,7 @@
     },
     {
       "n": "helloianneo/ian-xiaohei-illustrations",
-      "s": 13604,
+      "s": 13609,
       "sl": "13.6k",
       "u": "2026-12",
       "c": "visual",
@@ -828,7 +828,7 @@
     },
     {
       "n": "geekjourneyx/md2wechat-skill",
-      "s": 3856,
+      "s": 3860,
       "sl": "3.9k",
       "u": "2026-12",
       "c": "visual",
@@ -842,8 +842,8 @@
     },
     {
       "n": "OpenMontageInc/OpenMontage",
-      "s": 90023,
-      "sl": "90k",
+      "s": 90116,
+      "sl": "90.1k",
       "u": "2026-12",
       "c": "motion",
       "t": "skill",
@@ -856,8 +856,8 @@
     },
     {
       "n": "alchaincyf/huashu-art-motion",
-      "s": 8940,
-      "sl": "8.9k",
+      "s": 8957,
+      "sl": "9k",
       "u": "2026-12",
       "c": "motion",
       "t": "skill",
@@ -870,8 +870,8 @@
     },
     {
       "n": "iart-ai/motion-skills",
-      "s": 3444,
-      "sl": "3.4k",
+      "s": 3466,
+      "sl": "3.5k",
       "u": "2026-12",
       "c": "motion",
       "t": "skill",
@@ -884,7 +884,7 @@
     },
     {
       "n": "alchaincyf/huashu-motion",
-      "s": 3799,
+      "s": 3804,
       "sl": "3.8k",
       "u": "2026-12",
       "c": "motion",
@@ -898,7 +898,7 @@
     },
     {
       "n": "Agentchengfeng/chengfeng-videocut-skills",
-      "s": 3338,
+      "s": 3340,
       "sl": "3.3k",
       "u": "2026-10",
       "c": "motion",
@@ -912,7 +912,7 @@
     },
     {
       "n": "haidrrrry/claude-remotion-skill",
-      "s": 1910,
+      "s": 1917,
       "sl": "1.9k",
       "u": "2026-12",
       "c": "motion",
@@ -954,8 +954,8 @@
     },
     {
       "n": "zenstory-ai/video-recap-skills",
-      "s": 706,
-      "sl": "706",
+      "s": 709,
+      "sl": "709",
       "u": "2026-12",
       "c": "motion",
       "t": "skill",
@@ -996,8 +996,8 @@
     },
     {
       "n": "Panniantong/Agent-Reach",
-      "s": 122486,
-      "sl": "122.5k",
+      "s": 122616,
+      "sl": "122.6k",
       "u": "2026-12",
       "c": "web",
       "t": "tool",
@@ -1010,8 +1010,8 @@
     },
     {
       "n": "mvanhorn/last30days-skill",
-      "s": 86185,
-      "sl": "86.2k",
+      "s": 86325,
+      "sl": "86.3k",
       "u": "2026-12",
       "c": "web",
       "t": "skill",
@@ -1024,7 +1024,7 @@
     },
     {
       "n": "sansan0/TrendRadar",
-      "s": 64558,
+      "s": 64584,
       "sl": "64.6k",
       "u": "2026-12",
       "c": "web",
@@ -1038,7 +1038,7 @@
     },
     {
       "n": "qiye45/wechatDownload",
-      "s": 10304,
+      "s": 10309,
       "sl": "10.3k",
       "u": "2026-11",
       "c": "web",
@@ -1052,7 +1052,7 @@
     },
     {
       "n": "eze-is/web-access",
-      "s": 9566,
+      "s": 9568,
       "sl": "9.6k",
       "u": "2026-10",
       "c": "web",
@@ -1080,7 +1080,7 @@
     },
     {
       "n": "alchaincyf/nuwa-skill",
-      "s": 40886,
+      "s": 40923,
       "sl": "40.9k",
       "u": "2026-12",
       "c": "distill",
@@ -1094,7 +1094,7 @@
     },
     {
       "n": "yusufkaraaslan/Skill_Seekers",
-      "s": 15534,
+      "s": 15538,
       "sl": "15.5k",
       "u": "2026-12",
       "c": "distill",
@@ -1108,7 +1108,7 @@
     },
     {
       "n": "kangarooking/cangjie-skill",
-      "s": 13875,
+      "s": 13885,
       "sl": "13.9k",
       "u": "2026-12",
       "c": "distill",
@@ -1122,7 +1122,7 @@
     },
     {
       "n": "titanwings/distilly",
-      "s": 27276,
+      "s": 27285,
       "sl": "27.3k",
       "u": "2026-10",
       "c": "distill",
@@ -1136,7 +1136,7 @@
     },
     {
       "n": "deusyu/translate-book",
-      "s": 2613,
+      "s": 2615,
       "sl": "2.6k",
       "u": "2026-12",
       "c": "distill",
