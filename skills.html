@@ -79,7 +79,6 @@ excerpt: 精选 Agent Skills 目录，按工程方法论、设计与游戏、文
         <div class="sk-library">
             <div class="sk-toolbar">
                 <div class="sk-frow"><span class="fl">方向</span><div class="sk-chips" id="skFCat"></div></div>
-                <div class="sk-frow"><span class="fl">筛选</span><div class="sk-chips" id="skFTier"></div><div class="sk-chips" id="skFToggle"></div></div>
                 <div class="sk-controls">
                     <input class="sk-search" type="search" id="skQ" placeholder="搜索名称或关键词，如 公众号、TDD、知识图谱、去 AI 味" autocomplete="off" spellcheck="false">
                     <select class="sk-select" id="skSort" aria-label="排序方式">
@@ -122,7 +121,7 @@ excerpt: 精选 Agent Skills 目录，按工程方法论、设计与游戏、文
                 <p class="sub">每个条目的备注里都有线索</p>
                 <ul>
                     <li><b>危险命令：</b>SKILL.md 与随包脚本里有没有 <code>curl | bash</code>、往 settings 写权限规则、每次工具调用都触发的 hook。</li>
-                    <li><b>成本：</b>要不要 API key、要不要登录、按次计费还是额度制。本库用「开箱即用 / 需 key 或依赖」两档标注，细节写在备注里。</li>
+                    <li><b>成本：</b>要不要 API key、要不要登录、按次计费还是额度制。每个条目的备注里都写了，装之前扫一眼。</li>
                     <li><b>许可证：</b>约束较强的（AGPL、禁商用、需授权）会在卡片上带一个标签，具体条款以各仓库为准。</li>
                 </ul>
             </div>
@@ -142,17 +141,14 @@ excerpt: 精选 Agent Skills 目录，按工程方法论、设计与游戏、文
             <div class="sk-about-card">
                 <h3>收录范围与数据说明</h3>
                 <p>技能库收录值得长期跟随的 <b>Agent Skills、工作流框架与配套工具</b>，覆盖工程方法论、设计与游戏、文档与演示、专业领域、写作与内容、图文与封面、视频与动效、联网与调研、知识蒸馏九个方向。</p>
-                <p>每个条目按统一字段建档：能力描述、成本与注意事项、成本分级、交付形态、是否中文原生、是否首选、热度、最近更新时间、安装方式。<b>热度以 star 数表示</b>，每周由 GitHub Actions 自动刷新，只作相对参考，不是质量指标。</p>
+                <p>每个条目按统一字段建档：能力描述、注意事项、交付形态、是否首选、热度、最近更新时间、安装方式。<b>热度以 star 数表示</b>，每周由 GitHub Actions 自动刷新，只作相对参考，不是质量指标。</p>
                 <p>所有统计数字均由库内数据实时计算，页面与数据始终一致。新增条目前会通读 README；停更或归档的条目，会在复核时移出。</p>
                 <p class="fine">页面内容仅作技术参考；许可证以各仓库的 LICENSE 文件为准。</p>
             </div>
             <div class="sk-about-card">
                 <h3>字段口径与术语</h3>
                 <dl class="sk-kv">
-                    <dt>开箱即用</dt><dd>不需要 API key 和账号，也不需要 agent 之外的环境，装上就能跑。</dd>
-                    <dt>需 key / 依赖</dt><dd>需自备 API key 或付费服务，或需 Node / Python / ffmpeg / Playwright 等本地依赖。</dd>
                     <dt>首选</dt><dd>每个方向里最值得先试的几个。</dd>
-                    <dt>中文原生</dt><dd>技能内容以中文写成，或专门适配了中文平台与文风。</dd>
                     <dt>Agent Skill</dt><dd>含 SKILL.md 的目录，agent 按需加载的指令与脚本包，一般放 <code>~/.claude/skills/&lt;name&gt;/</code>。</dd>
                     <dt>工作流框架</dt><dd>自带 CLI 或安装器，会生成或编排一整套技能与命令，如 OpenSpec、BMAD、GSD、Trellis。</dd>
                     <dt>配套工具</dt><dd>CLI、桌面应用或独立服务，需自己包一层才能被 agent 调用。</dd>

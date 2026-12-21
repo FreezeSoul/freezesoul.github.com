@@ -12,7 +12,6 @@
     G.forEach(function (g, i) { GI[g.slug] = i; });
 
     var TYPE = { skill: 'Agent Skill', frame: '工作流框架', tool: '配套工具', mcp: 'MCP Server', cfg: '规则文件' };
-    var TIER = { green: ['开箱即用', 'is-ok'], amber: ['需 key / 依赖', 'is-key'] };
     /* 头条数字只给量级，分析用数字保持精确 */
     var NP = Math.floor(D.length / 10) * 10 + '+';
     var CN = ['零', '一', '二', '三', '四', '五', '六', '七', '八', '九', '十'];
@@ -23,9 +22,7 @@
     }
     function gh(n) { return 'https://github.com/' + n; }
     function pad2(n) { return (n < 10 ? '0' : '') + n; }
-    function byName(n) { for (var i = 0; i < D.length; i++) { if (D[i].n === n) return D[i]; } return null; }
     function cnNum(n) { return CN[n] || String(n); }
-    function tierBadge(x) { return '<span class="sk-badge ' + TIER[x.tier][1] + '">' + TIER[x.tier][0] + '</span>'; }
     /* 许可证只在约束较强时才上标签：传染性、禁商用、需授权、自定义条款 */
     function restrictive(lic) { return /^(AGPL|GPL|CC BY-NC|BSL|自定义)/.test(lic); }
 
@@ -34,12 +31,9 @@
         var sub = D.filter(function (x) { return x.c === g.slug; });
         return {
             n: sub.length,
-            ok: sub.filter(function (x) { return x.tier === 'green'; }).length,
             picks: sub.filter(function (x) { return x.pick; })
         };
     });
-    var nGreen = D.filter(function (x) { return x.tier === 'green'; }).length;
-    var nZh = D.filter(function (x) { return x.zh; }).length;
     var nPick = D.filter(function (x) { return x.pick; }).length;
     var now = new Date();
     /* 只算最近三个自然月（含当月）；u 只精确到月，宁可少算也不多报 */
@@ -72,10 +66,7 @@
     /* ---------- KPI ---------- */
     var KPIS = [
         { l: '收录技能', n: NP, d: G.length + ' 个方向，逐条核验', c: 'var(--accent)' },
-        { l: '开箱即用', n: nGreen, d: '无需 key，也无需额外环境', c: 'var(--success)' },
-        { l: '需 key 或依赖', n: D.length - nGreen, d: '装之前看一眼备注', c: 'var(--warning)' },
-        { l: '近三个月有更新', n: nFresh, d: '其余是稳定或不可替代的', c: 'var(--accent)' },
-        { l: '中文原生', n: nZh, d: '中文语境直接可用', c: 'var(--accent)' }
+        { l: '近三个月有更新', n: nFresh, d: '其余是稳定或不可替代的', c: 'var(--accent)' }
     ];
     document.getElementById('skKpis').innerHTML = KPIS.map(function (k) {
         return '<div class="sk-kpi" style="--kc:' + k.c + '"><div class="l">' + k.l + '</div>' +
@@ -85,7 +76,6 @@
     /* ---------- 分组总览 ---------- */
     document.getElementById('skGroupGrid').innerHTML = G.map(function (g, i) {
         var s = gStat[i];
-        var okW = s.n ? Math.round(s.ok / s.n * 100) : 0;
         var reps = s.picks.slice(0, 3).map(function (x) {
             return '<a href="' + gh(x.n) + '" target="_blank" rel="noopener">' + esc(x.n) + '</a>';
         }).join(' · ');
@@ -93,8 +83,6 @@
             '<div class="sk-gcard-top"><span class="idx">' + pad2(i + 1) + '</span><h3>' + esc(g.name) + '</h3><span class="cnt">' + s.n + ' 个</span></div>' +
             '<span class="sk-gcard-en">' + esc(g.en) + '</span>' +
             '<p class="sk-gcard-lead">' + esc(g.lead) + '</p>' +
-            '<div class="sk-meter" aria-hidden="true"><i class="ok" style="width:' + okW + '%"></i><i class="key" style="width:' + (100 - okW) + '%"></i></div>' +
-            '<p class="sk-meter-note">开箱即用 ' + s.ok + ' · 需 key 或依赖 ' + (s.n - s.ok) + ' · 首选 ' + s.picks.length + '</p>' +
             '<p class="sk-gcard-reps"><b>首选</b>　' + reps + '</p>' +
             '<button class="sk-gbtn" type="button" data-c="' + g.slug + '"><span>查看本组 ' + s.n + ' 个</span><span aria-hidden="true">→</span></button>' +
             '</article>';
@@ -110,8 +98,8 @@
           n: '技能不是装得越多越好。先拿同类的任务裸跑一次，模型本来就能稳定完成的，不必装。' },
         { t: '让 Agent 按工程纪律写代码', d: '需求先聊清楚，再规格、再计划、再 TDD，改完有审查。', picks: [
             ['mattpocock/skills', '轻量首选。grill-me 追问需求、diagnosing-bugs 排查 Bug，TDD 与 code-review 各管一段。'],
-            ['obra/superpowers', '完整流程。从头脑风暴到收尾分支串成一条线，适合陌生代码库和高风险改动。'],
-            ['Fission-AI/OpenSpec', '大模块先写 spec 再实现，归档后沉淀为规格库。'],
+            ['Fission-AI/OpenSpec', '同样轻。一条命令起一个变更，提案、规格、任务都是普通 Markdown，实现后归档，没有阶段门禁。'],
+            ['obra/superpowers', '最重的一档。会话启动即挂载，从头脑风暴到收尾分支都是强制步骤，适合陌生代码库和高风险改动。'],
             ['OthmanAdi/planning-with-files', '三个 Markdown 文件记录计划与进度，上下文被清空后能接着干。']],
           n: '小改动走整套流程会很慢。建议先在单个仓库试用，再决定要不要全局启用。' },
         { t: '做出不像 AI 的界面', d: '先生成方向和参考，再在浏览器里复查，而不是堆几段审美提示词。', picks: [
@@ -169,9 +157,8 @@
         });
         var h = '<h3 class="sk-pb-title">' + esc(p.t) + '</h3><p class="sk-pb-desc">' + esc(p.d) + '</p><div class="sk-pb-label">RECOMMENDED</div>';
         p.picks.forEach(function (pk, j) {
-            var x = byName(pk[0]);
             h += '<div class="sk-pick"><div class="n">' + pad2(j + 1) + '</div><div class="b">' +
-                '<a href="' + gh(pk[0]) + '" target="_blank" rel="noopener">' + esc(pk[0]) + '</a>' + (x ? tierBadge(x) : '') +
+                '<a href="' + gh(pk[0]) + '" target="_blank" rel="noopener">' + esc(pk[0]) + '</a>' +
                 '<p>' + esc(pk[1]) + '</p></div></div>';
         });
         h += '<div class="sk-pb-note"><b>提醒</b>　' + esc(p.n) + '</div>';
@@ -183,34 +170,23 @@
     });
     renderPath(0);
 
-    /* ---------- 技能库：筛选 / 搜索 / 排序 / 分组渲染 ---------- */
-    var F = { cat: 'all', tier: 'all', pick: false, zh: false, sort: 'group', view: 'grid' };
+    /* ---------- 技能库：按方向筛选 / 搜索 / 排序 / 分组渲染 ---------- */
+    var F = { cat: 'all', sort: 'group', view: 'grid' };
     var grid = document.getElementById('skGrid');
     var qEl = document.getElementById('skQ');
 
-    function chips(el, html) {
-        el.innerHTML = html;
-    }
     function renderChips() {
-        chips(document.getElementById('skFCat'),
-            '<button class="sk-chip' + (F.cat === 'all' ? ' is-on' : '') + '" type="button" data-f="cat" data-v="all">全部<b>' + D.length + '</b></button>' +
+        document.getElementById('skFCat').innerHTML =
+            '<button class="sk-chip' + (F.cat === 'all' ? ' is-on' : '') + '" type="button" data-v="all">全部<b>' + D.length + '</b></button>' +
             G.map(function (g, i) {
-                return '<button class="sk-chip' + (F.cat === g.slug ? ' is-on' : '') + '" type="button" data-f="cat" data-v="' + g.slug + '">' +
+                return '<button class="sk-chip' + (F.cat === g.slug ? ' is-on' : '') + '" type="button" data-v="' + g.slug + '">' +
                     pad2(i + 1) + ' ' + esc(g.name) + '<b>' + gStat[i].n + '</b></button>';
-            }).join(''));
-        chips(document.getElementById('skFTier'),
-            '<button class="sk-chip' + (F.tier === 'all' ? ' is-on' : '') + '" type="button" data-f="tier" data-v="all">成本不限</button>' +
-            '<button class="sk-chip' + (F.tier === 'green' ? ' is-on' : '') + '" type="button" data-f="tier" data-v="green">开箱即用<b>' + nGreen + '</b></button>' +
-            '<button class="sk-chip' + (F.tier === 'amber' ? ' is-on' : '') + '" type="button" data-f="tier" data-v="amber">需 key 或依赖<b>' + (D.length - nGreen) + '</b></button>');
-        chips(document.getElementById('skFToggle'),
-            '<button class="sk-chip' + (F.pick ? ' is-on' : '') + '" type="button" data-f="pick" aria-pressed="' + F.pick + '">只看首选<b>' + nPick + '</b></button>' +
-            '<button class="sk-chip' + (F.zh ? ' is-on' : '') + '" type="button" data-f="zh" aria-pressed="' + F.zh + '">中文原生<b>' + nZh + '</b></button>');
+            }).join('');
     }
-    document.querySelector('.sk-toolbar').addEventListener('click', function (e) {
+    document.getElementById('skFCat').addEventListener('click', function (e) {
         var b = e.target.closest('.sk-chip');
         if (!b) return;
-        var f = b.dataset.f, v = b.dataset.v;
-        if (f === 'pick' || f === 'zh') F[f] = !F[f]; else F[f] = v;
+        F.cat = b.dataset.v;
         renderChips();
         renderLib();
     });
@@ -221,11 +197,10 @@
         var desc = '<div class="sk-card-desc">' + esc(x.d) + '</div>';
         var note = x.note ? '<div class="sk-card-note">' + esc(x.note) + '</div>' : '';
         var tags = '<div class="sk-card-tags">' +
-            (x.pick ? '<span class="sk-badge is-pick">首选</span>' : '') + tierBadge(x) +
+            (x.pick ? '<span class="sk-badge is-pick">首选</span>' : '') +
             (flat ? '<span class="sk-badge">' + esc(G[GI[x.c]].name) + '</span>' : '') +
             '<span class="sk-badge">' + TYPE[x.t] + '</span>' +
             (x.off ? '<span class="sk-badge">官方</span>' : '') +
-            (x.zh ? '<span class="sk-badge">中文</span>' : '') +
             (restrictive(x.lic) ? '<span class="sk-badge">' + esc(x.lic) + '</span>' : '') +
             '</div>';
         var inst = x.i ? '<div class="sk-card-inst">安装 <code>' + esc(x.i) + '</code></div>' : '';
@@ -238,8 +213,7 @@
     function renderLib() {
         var q = qEl.value.trim().toLowerCase();
         var list = D.filter(function (x) {
-            return (F.cat === 'all' || x.c === F.cat) && (F.tier === 'all' || x.tier === F.tier) &&
-                (!F.pick || x.pick) && (!F.zh || x.zh) &&
+            return (F.cat === 'all' || x.c === F.cat) &&
                 (!q || (x.n + ' ' + x.d + ' ' + x.note + ' ' + x.lic).toLowerCase().indexOf(q) !== -1);
         });
         var flat = F.sort !== 'group';
@@ -248,16 +222,13 @@
 
         var parts = [];
         if (F.cat !== 'all') parts.push(G[GI[F.cat]].name);
-        if (F.tier !== 'all') parts.push(TIER[F.tier][0]);
-        if (F.pick) parts.push('只看首选');
-        if (F.zh) parts.push('中文原生');
         if (q) parts.push('搜索「' + q + '」');
         document.getElementById('skCount').textContent = list.length + ' / ' + D.length + ' 个技能' + (parts.length ? ' · ' + parts.join(' · ') : '');
 
         var compact = F.view === 'compact';
         grid.className = 'sk-grid' + (compact ? ' is-compact' : '');
         if (!list.length) {
-            grid.innerHTML = '<div class="sk-empty">没有匹配的技能，换个筛选条件试试</div>';
+            grid.innerHTML = '<div class="sk-empty">没有匹配的技能，换个方向或关键词试试</div>';
             return;
         }
         var html = '';

@@ -268,7 +268,7 @@
 
 .sk-kpis {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
 }
 
@@ -407,26 +407,6 @@
   font-size: var(--text-sm);
   line-height: 1.7;
   color: var(--text-secondary);
-}
-
-/* 成本构成条：绿 = 开箱即用，琥珀 = 需 key 或依赖 */
-.sk-meter {
-  display: flex;
-  height: 4px;
-  margin-bottom: 6px;
-  border-radius: 2px;
-  overflow: hidden;
-  background: var(--bg-hover);
-
-  .ok { background: var(--success); }
-  .key { background: var(--warning); }
-}
-
-.sk-meter-note {
-  margin: 0 0 14px;
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  color: var(--text-tertiary);
 }
 
 .sk-gcard-reps {
@@ -589,7 +569,6 @@
 
 .sk-chips {
   display: flex;
-  /* 基准宽度让第二组在窄屏整体换行，而不是拆散了零散排布 */
   flex: 1 1 260px;
   flex-wrap: wrap;
   gap: 7px;
@@ -793,14 +772,7 @@
   color: var(--text-secondary);
   white-space: nowrap;
 
-  &.is-ok { background: rgba(131, 199, 161, 0.14); color: var(--success); font-weight: 600; }
-  &.is-key { background: rgba(217, 178, 106, 0.14); color: var(--warning); font-weight: 600; }
   &.is-pick { background: var(--accent); color: var(--accent-on); font-weight: 600; }
-}
-
-[data-theme="light"] .sk-badge {
-  &.is-ok { background: rgba(52, 124, 87, 0.12); }
-  &.is-key { background: rgba(149, 102, 31, 0.12); }
 }
 
 .sk-card-inst {
@@ -977,7 +949,6 @@ html.embed {
 @media (max-width: 1000px) {
   .sk-hero { grid-template-columns: minmax(0, 1fr); gap: 32px; }
   .sk-hero .sk-panel { margin-top: 0; }
-  .sk-kpis { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .sk-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .sk-picker { grid-template-columns: minmax(0, 1fr); }
   .sk-picker-tabs { flex-direction: row; overflow-x: auto; }
@@ -995,7 +966,6 @@ html.embed {
 
   .sk { --sk-sticky: 158px; }
   .sk-hero { padding: 48px 0 36px; }
-  .sk-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .sk-groups,
   .sk-notes,
   .sk-about { grid-template-columns: minmax(0, 1fr); }
@@ -1005,7 +975,7 @@ html.embed {
   .sk-sec-head h2 { font-size: var(--text-xl); }
   .sk-dist { grid-template-columns: 24px 96px minmax(0, 1fr) 28px; }
   .sk-ghead { grid-template-columns: 44px minmax(0, 1fr) auto; }
-  /* 窄屏下标签单独一行，两组筛选各自整行排布，避免换行后错位 */
+  /* 窄屏下标签单独一行 */
   .sk-frow { flex-direction: column; align-items: flex-start; gap: 7px; }
   .sk-chips { flex: 0 0 auto; }
   .sk-grid.is-compact .sk-card { flex-direction: column; gap: 8px; }
